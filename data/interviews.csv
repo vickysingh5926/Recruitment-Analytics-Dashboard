@@ -1,0 +1,2398 @@
+interview_id,candidate_id,round_name,score,status
+1,1,Screening,40.0,Failed
+2,2,Screening,43.0,Failed
+3,3,Screening,41.0,Failed
+4,4,Screening,56.0,Passed
+5,4,Technical Interview,49.0,Failed
+6,5,Screening,67.0,Passed
+7,5,Technical Interview,41.0,Failed
+8,6,Screening,75.0,Passed
+9,6,Technical Interview,75.0,Passed
+10,6,HR Interview,31.0,Failed
+11,7,Screening,52.0,Failed
+12,8,Screening,61.0,Passed
+13,8,Technical Interview,88.0,Passed
+14,8,HR Interview,74.0,Passed
+15,9,Screening,54.0,Failed
+16,10,Screening,50.0,Failed
+17,11,Screening,43.0,Failed
+18,12,Screening,46.0,Failed
+19,13,Screening,58.0,Passed
+20,13,Technical Interview,67.0,Passed
+21,13,HR Interview,62.0,Failed
+22,14,Screening,47.0,Failed
+23,15,Screening,45.0,Failed
+24,16,Screening,55.0,Passed
+25,16,Technical Interview,51.0,Failed
+26,17,Screening,69.0,Passed
+27,17,Technical Interview,100.0,Passed
+28,17,HR Interview,56.0,Failed
+29,18,Screening,54.0,Failed
+30,19,Screening,57.0,Passed
+31,19,Technical Interview,61.0,Passed
+32,19,HR Interview,71.0,Passed
+33,20,Screening,36.0,Failed
+34,21,Screening,81.0,Passed
+35,21,Technical Interview,90.0,Passed
+36,21,HR Interview,83.0,Passed
+37,22,Screening,76.0,Passed
+38,22,Technical Interview,66.0,Passed
+39,22,HR Interview,45.0,Failed
+40,23,Screening,41.0,Failed
+41,24,Screening,30.0,Failed
+42,25,Screening,83.0,Passed
+43,25,Technical Interview,80.0,Passed
+44,25,HR Interview,59.0,Failed
+45,26,Screening,70.0,Passed
+46,26,Technical Interview,75.0,Passed
+47,26,HR Interview,34.0,Failed
+48,27,Screening,55.0,Passed
+49,27,Technical Interview,69.0,Passed
+50,27,HR Interview,68.0,Passed
+51,28,Screening,50.0,Failed
+52,29,Screening,62.0,Passed
+53,29,Technical Interview,64.0,Passed
+54,29,HR Interview,59.0,Failed
+55,30,Screening,38.0,Failed
+56,31,Screening,47.0,Failed
+57,32,Screening,44.0,Failed
+58,33,Screening,56.0,Passed
+59,33,Technical Interview,75.0,Passed
+60,33,HR Interview,68.0,Passed
+61,34,Screening,67.0,Passed
+62,34,Technical Interview,70.0,Passed
+63,34,HR Interview,51.0,Failed
+64,35,Screening,43.0,Failed
+65,36,Screening,54.0,Failed
+66,37,Screening,68.0,Passed
+67,37,Technical Interview,64.0,Passed
+68,37,HR Interview,46.0,Failed
+69,38,Screening,63.0,Passed
+70,38,Technical Interview,79.0,Passed
+71,38,HR Interview,49.0,Failed
+72,39,Screening,49.0,Failed
+73,40,Screening,60.0,Passed
+74,40,Technical Interview,72.0,Passed
+75,40,HR Interview,52.0,Failed
+76,41,Screening,83.0,Passed
+77,41,Technical Interview,61.0,Passed
+78,41,HR Interview,63.0,Failed
+79,42,Screening,60.0,Passed
+80,42,Technical Interview,67.0,Passed
+81,42,HR Interview,60.0,Failed
+82,43,Screening,65.0,Passed
+83,43,Technical Interview,70.0,Passed
+84,43,HR Interview,65.0,Passed
+85,44,Screening,45.0,Failed
+86,45,Screening,67.0,Passed
+87,45,Technical Interview,61.0,Passed
+88,45,HR Interview,61.0,Failed
+89,46,Screening,44.0,Failed
+90,47,Screening,57.0,Passed
+91,47,Technical Interview,79.0,Passed
+92,47,HR Interview,84.0,Passed
+93,48,Screening,66.0,Passed
+94,48,Technical Interview,87.0,Passed
+95,48,HR Interview,69.0,Passed
+96,49,Screening,60.0,Passed
+97,49,Technical Interview,24.0,Failed
+98,50,Screening,47.0,Failed
+99,51,Screening,47.0,Failed
+100,52,Screening,72.0,Passed
+101,52,Technical Interview,69.0,Passed
+102,52,HR Interview,34.0,Failed
+103,53,Screening,56.0,Passed
+104,53,Technical Interview,100.0,Passed
+105,53,HR Interview,83.0,Passed
+106,54,Screening,54.0,Failed
+107,55,Screening,51.0,Failed
+108,56,Screening,55.0,Passed
+109,56,Technical Interview,56.0,Failed
+110,57,Screening,35.0,Failed
+111,58,Screening,63.0,Passed
+112,58,Technical Interview,47.0,Failed
+113,59,Screening,59.0,Passed
+114,59,Technical Interview,70.0,Passed
+115,59,HR Interview,36.0,Failed
+116,60,Screening,49.0,Failed
+117,61,Screening,73.0,Passed
+118,61,Technical Interview,84.0,Passed
+119,61,HR Interview,81.0,Passed
+120,62,Screening,58.0,Passed
+121,62,Technical Interview,58.0,Failed
+122,63,Screening,67.0,Passed
+123,63,Technical Interview,71.0,Passed
+124,63,HR Interview,55.0,Failed
+125,64,Screening,61.0,Passed
+126,64,Technical Interview,56.0,Failed
+127,65,Screening,71.0,Passed
+128,65,Technical Interview,76.0,Passed
+129,65,HR Interview,62.0,Failed
+130,66,Screening,53.0,Failed
+131,67,Screening,37.0,Failed
+132,68,Screening,65.0,Passed
+133,68,Technical Interview,42.0,Failed
+134,69,Screening,60.0,Passed
+135,69,Technical Interview,86.0,Passed
+136,69,HR Interview,62.0,Failed
+137,70,Screening,39.0,Failed
+138,71,Screening,62.0,Passed
+139,71,Technical Interview,82.0,Passed
+140,71,HR Interview,60.0,Failed
+141,72,Screening,52.0,Failed
+142,73,Screening,61.0,Passed
+143,73,Technical Interview,83.0,Passed
+144,73,HR Interview,52.0,Failed
+145,74,Screening,45.0,Failed
+146,75,Screening,62.0,Passed
+147,75,Technical Interview,43.0,Failed
+148,76,Screening,61.0,Passed
+149,76,Technical Interview,69.0,Passed
+150,76,HR Interview,55.0,Failed
+151,77,Screening,70.0,Passed
+152,77,Technical Interview,69.0,Passed
+153,77,HR Interview,53.0,Failed
+154,78,Screening,68.0,Passed
+155,78,Technical Interview,63.0,Passed
+156,78,HR Interview,73.0,Passed
+157,79,Screening,70.0,Passed
+158,79,Technical Interview,53.0,Failed
+159,80,Screening,52.0,Failed
+160,81,Screening,75.0,Passed
+161,81,Technical Interview,66.0,Passed
+162,81,HR Interview,48.0,Failed
+163,82,Screening,68.0,Passed
+164,82,Technical Interview,56.0,Failed
+165,83,Screening,85.0,Passed
+166,83,Technical Interview,55.0,Failed
+167,84,Screening,34.0,Failed
+168,85,Screening,65.0,Passed
+169,85,Technical Interview,50.0,Failed
+170,86,Screening,41.0,Failed
+171,87,Screening,69.0,Passed
+172,87,Technical Interview,66.0,Passed
+173,87,HR Interview,66.0,Passed
+174,88,Screening,83.0,Passed
+175,88,Technical Interview,41.0,Failed
+176,89,Screening,43.0,Failed
+177,90,Screening,37.0,Failed
+178,91,Screening,49.0,Failed
+179,92,Screening,60.0,Passed
+180,92,Technical Interview,73.0,Passed
+181,92,HR Interview,31.0,Failed
+182,93,Screening,74.0,Passed
+183,93,Technical Interview,77.0,Passed
+184,93,HR Interview,50.0,Failed
+185,94,Screening,47.0,Failed
+186,95,Screening,63.0,Passed
+187,95,Technical Interview,49.0,Failed
+188,96,Screening,74.0,Passed
+189,96,Technical Interview,93.0,Passed
+190,96,HR Interview,58.0,Failed
+191,97,Screening,69.0,Passed
+192,97,Technical Interview,68.0,Passed
+193,97,HR Interview,37.0,Failed
+194,98,Screening,71.0,Passed
+195,98,Technical Interview,51.0,Failed
+196,99,Screening,52.0,Failed
+197,100,Screening,46.0,Failed
+198,101,Screening,59.0,Passed
+199,101,Technical Interview,51.0,Failed
+200,102,Screening,49.0,Failed
+201,103,Screening,39.0,Failed
+202,104,Screening,37.0,Failed
+203,105,Screening,76.0,Passed
+204,105,Technical Interview,86.0,Passed
+205,105,HR Interview,76.0,Passed
+206,106,Screening,79.0,Passed
+207,106,Technical Interview,82.0,Passed
+208,106,HR Interview,61.0,Failed
+209,107,Screening,82.0,Passed
+210,107,Technical Interview,65.0,Passed
+211,107,HR Interview,79.0,Passed
+212,108,Screening,77.0,Passed
+213,108,Technical Interview,58.0,Failed
+214,109,Screening,46.0,Failed
+215,110,Screening,86.0,Passed
+216,110,Technical Interview,71.0,Passed
+217,110,HR Interview,68.0,Passed
+218,111,Screening,41.0,Failed
+219,112,Screening,42.0,Failed
+220,113,Screening,71.0,Passed
+221,113,Technical Interview,73.0,Passed
+222,113,HR Interview,76.0,Passed
+223,114,Screening,62.0,Passed
+224,114,Technical Interview,75.0,Passed
+225,114,HR Interview,75.0,Passed
+226,115,Screening,64.0,Passed
+227,115,Technical Interview,83.0,Passed
+228,115,HR Interview,32.0,Failed
+229,116,Screening,28.0,Failed
+230,117,Screening,66.0,Passed
+231,117,Technical Interview,24.0,Failed
+232,118,Screening,81.0,Passed
+233,118,Technical Interview,88.0,Passed
+234,118,HR Interview,74.0,Passed
+235,119,Screening,63.0,Passed
+236,119,Technical Interview,61.0,Passed
+237,119,HR Interview,54.0,Failed
+238,120,Screening,54.0,Failed
+239,121,Screening,83.0,Passed
+240,121,Technical Interview,100.0,Passed
+241,121,HR Interview,99.0,Passed
+242,122,Screening,65.0,Passed
+243,122,Technical Interview,86.0,Passed
+244,122,HR Interview,74.0,Passed
+245,123,Screening,54.0,Failed
+246,124,Screening,95.0,Passed
+247,124,Technical Interview,100.0,Passed
+248,124,HR Interview,64.0,Failed
+249,125,Screening,41.0,Failed
+250,126,Screening,46.0,Failed
+251,127,Screening,29.0,Failed
+252,128,Screening,36.0,Failed
+253,129,Screening,40.0,Failed
+254,130,Screening,72.0,Passed
+255,130,Technical Interview,79.0,Passed
+256,130,HR Interview,79.0,Passed
+257,131,Screening,76.0,Passed
+258,131,Technical Interview,88.0,Passed
+259,131,HR Interview,65.0,Passed
+260,132,Screening,60.0,Passed
+261,132,Technical Interview,70.0,Passed
+262,132,HR Interview,29.0,Failed
+263,133,Screening,59.0,Passed
+264,133,Technical Interview,63.0,Passed
+265,133,HR Interview,72.0,Passed
+266,134,Screening,44.0,Failed
+267,135,Screening,72.0,Passed
+268,135,Technical Interview,69.0,Passed
+269,135,HR Interview,75.0,Passed
+270,136,Screening,85.0,Passed
+271,136,Technical Interview,100.0,Passed
+272,136,HR Interview,73.0,Passed
+273,137,Screening,47.0,Failed
+274,138,Screening,54.0,Failed
+275,139,Screening,65.0,Passed
+276,139,Technical Interview,16.0,Failed
+277,140,Screening,76.0,Passed
+278,140,Technical Interview,78.0,Passed
+279,140,HR Interview,45.0,Failed
+280,141,Screening,84.0,Passed
+281,141,Technical Interview,90.0,Passed
+282,141,HR Interview,91.0,Passed
+283,142,Screening,66.0,Passed
+284,142,Technical Interview,75.0,Passed
+285,142,HR Interview,83.0,Passed
+286,143,Screening,68.0,Passed
+287,143,Technical Interview,57.0,Failed
+288,144,Screening,45.0,Failed
+289,145,Screening,59.0,Passed
+290,145,Technical Interview,58.0,Failed
+291,146,Screening,60.0,Passed
+292,146,Technical Interview,99.0,Passed
+293,146,HR Interview,61.0,Failed
+294,147,Screening,77.0,Passed
+295,147,Technical Interview,68.0,Passed
+296,147,HR Interview,85.0,Passed
+297,148,Screening,67.0,Passed
+298,148,Technical Interview,55.0,Failed
+299,149,Screening,52.0,Failed
+300,150,Screening,60.0,Passed
+301,150,Technical Interview,48.0,Failed
+302,151,Screening,35.0,Failed
+303,152,Screening,64.0,Passed
+304,152,Technical Interview,61.0,Passed
+305,152,HR Interview,48.0,Failed
+306,153,Screening,47.0,Failed
+307,154,Screening,77.0,Passed
+308,154,Technical Interview,89.0,Passed
+309,154,HR Interview,56.0,Failed
+310,155,Screening,53.0,Failed
+311,156,Screening,83.0,Passed
+312,156,Technical Interview,75.0,Passed
+313,156,HR Interview,72.0,Passed
+314,157,Screening,39.0,Failed
+315,158,Screening,60.0,Passed
+316,158,Technical Interview,51.0,Failed
+317,159,Screening,43.0,Failed
+318,160,Screening,54.0,Failed
+319,161,Screening,44.0,Failed
+320,162,Screening,56.0,Passed
+321,162,Technical Interview,59.0,Failed
+322,163,Screening,41.0,Failed
+323,164,Screening,58.0,Passed
+324,164,Technical Interview,72.0,Passed
+325,164,HR Interview,74.0,Passed
+326,165,Screening,48.0,Failed
+327,166,Screening,74.0,Passed
+328,166,Technical Interview,96.0,Passed
+329,166,HR Interview,63.0,Failed
+330,167,Screening,63.0,Passed
+331,167,Technical Interview,89.0,Passed
+332,167,HR Interview,68.0,Passed
+333,168,Screening,62.0,Passed
+334,168,Technical Interview,59.0,Failed
+335,169,Screening,74.0,Passed
+336,169,Technical Interview,38.0,Failed
+337,170,Screening,62.0,Passed
+338,170,Technical Interview,58.0,Failed
+339,171,Screening,48.0,Failed
+340,172,Screening,56.0,Passed
+341,172,Technical Interview,65.0,Passed
+342,172,HR Interview,65.0,Passed
+343,173,Screening,48.0,Failed
+344,174,Screening,57.0,Passed
+345,174,Technical Interview,64.0,Passed
+346,174,HR Interview,64.0,Failed
+347,175,Screening,63.0,Passed
+348,175,Technical Interview,78.0,Passed
+349,175,HR Interview,58.0,Failed
+350,176,Screening,59.0,Passed
+351,176,Technical Interview,46.0,Failed
+352,177,Screening,41.0,Failed
+353,178,Screening,50.0,Failed
+354,179,Screening,67.0,Passed
+355,179,Technical Interview,81.0,Passed
+356,179,HR Interview,42.0,Failed
+357,180,Screening,54.0,Failed
+358,181,Screening,38.0,Failed
+359,182,Screening,68.0,Passed
+360,182,Technical Interview,44.0,Failed
+361,183,Screening,45.0,Failed
+362,184,Screening,69.0,Passed
+363,184,Technical Interview,91.0,Passed
+364,184,HR Interview,58.0,Failed
+365,185,Screening,64.0,Passed
+366,185,Technical Interview,75.0,Passed
+367,185,HR Interview,60.0,Failed
+368,186,Screening,58.0,Passed
+369,186,Technical Interview,50.0,Failed
+370,187,Screening,38.0,Failed
+371,188,Screening,66.0,Passed
+372,188,Technical Interview,44.0,Failed
+373,189,Screening,62.0,Passed
+374,189,Technical Interview,80.0,Passed
+375,189,HR Interview,48.0,Failed
+376,190,Screening,65.0,Passed
+377,190,Technical Interview,73.0,Passed
+378,190,HR Interview,81.0,Passed
+379,191,Screening,51.0,Failed
+380,192,Screening,63.0,Passed
+381,192,Technical Interview,62.0,Passed
+382,192,HR Interview,43.0,Failed
+383,193,Screening,65.0,Passed
+384,193,Technical Interview,64.0,Passed
+385,193,HR Interview,69.0,Passed
+386,194,Screening,29.0,Failed
+387,195,Screening,56.0,Passed
+388,195,Technical Interview,62.0,Passed
+389,195,HR Interview,30.0,Failed
+390,196,Screening,58.0,Passed
+391,196,Technical Interview,63.0,Passed
+392,196,HR Interview,77.0,Passed
+393,197,Screening,43.0,Failed
+394,198,Screening,49.0,Failed
+395,199,Screening,59.0,Passed
+396,199,Technical Interview,86.0,Passed
+397,199,HR Interview,58.0,Failed
+398,200,Screening,67.0,Passed
+399,200,Technical Interview,66.0,Passed
+400,200,HR Interview,42.0,Failed
+401,201,Screening,68.0,Passed
+402,201,Technical Interview,51.0,Failed
+403,202,Screening,52.0,Failed
+404,203,Screening,60.0,Passed
+405,203,Technical Interview,58.0,Failed
+406,204,Screening,68.0,Passed
+407,204,Technical Interview,64.0,Passed
+408,204,HR Interview,82.0,Passed
+409,205,Screening,43.0,Failed
+410,206,Screening,67.0,Passed
+411,206,Technical Interview,71.0,Passed
+412,206,HR Interview,48.0,Failed
+413,207,Screening,83.0,Passed
+414,207,Technical Interview,96.0,Passed
+415,207,HR Interview,88.0,Passed
+416,208,Screening,37.0,Failed
+417,209,Screening,64.0,Passed
+418,209,Technical Interview,72.0,Passed
+419,209,HR Interview,60.0,Failed
+420,210,Screening,83.0,Passed
+421,210,Technical Interview,65.0,Passed
+422,210,HR Interview,69.0,Passed
+423,211,Screening,66.0,Passed
+424,211,Technical Interview,77.0,Passed
+425,211,HR Interview,79.0,Passed
+426,212,Screening,55.0,Passed
+427,212,Technical Interview,41.0,Failed
+428,213,Screening,56.0,Passed
+429,213,Technical Interview,64.0,Passed
+430,213,HR Interview,52.0,Failed
+431,214,Screening,48.0,Failed
+432,215,Screening,55.0,Passed
+433,215,Technical Interview,51.0,Failed
+434,216,Screening,66.0,Passed
+435,216,Technical Interview,55.0,Failed
+436,217,Screening,51.0,Failed
+437,218,Screening,47.0,Failed
+438,219,Screening,58.0,Passed
+439,219,Technical Interview,50.0,Failed
+440,220,Screening,75.0,Passed
+441,220,Technical Interview,68.0,Passed
+442,220,HR Interview,53.0,Failed
+443,221,Screening,80.0,Passed
+444,221,Technical Interview,83.0,Passed
+445,221,HR Interview,88.0,Passed
+446,222,Screening,58.0,Passed
+447,222,Technical Interview,27.0,Failed
+448,223,Screening,48.0,Failed
+449,224,Screening,42.0,Failed
+450,225,Screening,55.0,Passed
+451,225,Technical Interview,50.0,Failed
+452,226,Screening,56.0,Passed
+453,226,Technical Interview,70.0,Passed
+454,226,HR Interview,42.0,Failed
+455,227,Screening,41.0,Failed
+456,228,Screening,63.0,Passed
+457,228,Technical Interview,64.0,Passed
+458,228,HR Interview,63.0,Failed
+459,229,Screening,48.0,Failed
+460,230,Screening,79.0,Passed
+461,230,Technical Interview,80.0,Passed
+462,230,HR Interview,61.0,Failed
+463,231,Screening,87.0,Passed
+464,231,Technical Interview,94.0,Passed
+465,231,HR Interview,62.0,Failed
+466,232,Screening,50.0,Failed
+467,233,Screening,49.0,Failed
+468,234,Screening,59.0,Passed
+469,234,Technical Interview,48.0,Failed
+470,235,Screening,62.0,Passed
+471,235,Technical Interview,72.0,Passed
+472,235,HR Interview,45.0,Failed
+473,236,Screening,48.0,Failed
+474,237,Screening,51.0,Failed
+475,238,Screening,67.0,Passed
+476,238,Technical Interview,21.0,Failed
+477,239,Screening,72.0,Passed
+478,239,Technical Interview,45.0,Failed
+479,240,Screening,75.0,Passed
+480,240,Technical Interview,71.0,Passed
+481,240,HR Interview,70.0,Passed
+482,241,Screening,79.0,Passed
+483,241,Technical Interview,89.0,Passed
+484,241,HR Interview,56.0,Failed
+485,242,Screening,75.0,Passed
+486,242,Technical Interview,74.0,Passed
+487,242,HR Interview,70.0,Passed
+488,243,Screening,69.0,Passed
+489,243,Technical Interview,56.0,Failed
+490,244,Screening,53.0,Failed
+491,245,Screening,72.0,Passed
+492,245,Technical Interview,80.0,Passed
+493,245,HR Interview,78.0,Passed
+494,246,Screening,69.0,Passed
+495,246,Technical Interview,59.0,Failed
+496,247,Screening,78.0,Passed
+497,247,Technical Interview,56.0,Failed
+498,248,Screening,68.0,Passed
+499,248,Technical Interview,73.0,Passed
+500,248,HR Interview,45.0,Failed
+501,249,Screening,55.0,Passed
+502,249,Technical Interview,64.0,Passed
+503,249,HR Interview,59.0,Failed
+504,250,Screening,57.0,Passed
+505,250,Technical Interview,78.0,Passed
+506,250,HR Interview,70.0,Passed
+507,251,Screening,46.0,Failed
+508,252,Screening,67.0,Passed
+509,252,Technical Interview,58.0,Failed
+510,253,Screening,79.0,Passed
+511,253,Technical Interview,88.0,Passed
+512,253,HR Interview,62.0,Failed
+513,254,Screening,52.0,Failed
+514,255,Screening,56.0,Passed
+515,255,Technical Interview,36.0,Failed
+516,256,Screening,43.0,Failed
+517,257,Screening,64.0,Passed
+518,257,Technical Interview,61.0,Passed
+519,257,HR Interview,44.0,Failed
+520,258,Screening,73.0,Passed
+521,258,Technical Interview,90.0,Passed
+522,258,HR Interview,70.0,Passed
+523,259,Screening,50.0,Failed
+524,260,Screening,30.0,Failed
+525,261,Screening,56.0,Passed
+526,261,Technical Interview,73.0,Passed
+527,261,HR Interview,54.0,Failed
+528,262,Screening,58.0,Passed
+529,262,Technical Interview,86.0,Passed
+530,262,HR Interview,44.0,Failed
+531,263,Screening,74.0,Passed
+532,263,Technical Interview,75.0,Passed
+533,263,HR Interview,76.0,Passed
+534,264,Screening,58.0,Passed
+535,264,Technical Interview,56.0,Failed
+536,265,Screening,62.0,Passed
+537,265,Technical Interview,73.0,Passed
+538,265,HR Interview,85.0,Passed
+539,266,Screening,62.0,Passed
+540,266,Technical Interview,43.0,Failed
+541,267,Screening,71.0,Passed
+542,267,Technical Interview,59.0,Failed
+543,268,Screening,75.0,Passed
+544,268,Technical Interview,59.0,Failed
+545,269,Screening,55.0,Passed
+546,269,Technical Interview,54.0,Failed
+547,270,Screening,60.0,Passed
+548,270,Technical Interview,68.0,Passed
+549,270,HR Interview,63.0,Failed
+550,271,Screening,75.0,Passed
+551,271,Technical Interview,85.0,Passed
+552,271,HR Interview,48.0,Failed
+553,272,Screening,45.0,Failed
+554,273,Screening,48.0,Failed
+555,274,Screening,47.0,Failed
+556,275,Screening,56.0,Passed
+557,275,Technical Interview,42.0,Failed
+558,276,Screening,58.0,Passed
+559,276,Technical Interview,61.0,Passed
+560,276,HR Interview,80.0,Passed
+561,277,Screening,58.0,Passed
+562,277,Technical Interview,72.0,Passed
+563,277,HR Interview,82.0,Passed
+564,278,Screening,81.0,Passed
+565,278,Technical Interview,87.0,Passed
+566,278,HR Interview,85.0,Passed
+567,279,Screening,50.0,Failed
+568,280,Screening,68.0,Passed
+569,280,Technical Interview,57.0,Failed
+570,281,Screening,45.0,Failed
+571,282,Screening,58.0,Passed
+572,282,Technical Interview,78.0,Passed
+573,282,HR Interview,53.0,Failed
+574,283,Screening,37.0,Failed
+575,284,Screening,72.0,Passed
+576,284,Technical Interview,77.0,Passed
+577,284,HR Interview,50.0,Failed
+578,285,Screening,53.0,Failed
+579,286,Screening,71.0,Passed
+580,286,Technical Interview,68.0,Passed
+581,286,HR Interview,36.0,Failed
+582,287,Screening,55.0,Passed
+583,287,Technical Interview,78.0,Passed
+584,287,HR Interview,61.0,Failed
+585,288,Screening,84.0,Passed
+586,288,Technical Interview,80.0,Passed
+587,288,HR Interview,58.0,Failed
+588,289,Screening,71.0,Passed
+589,289,Technical Interview,74.0,Passed
+590,289,HR Interview,28.0,Failed
+591,290,Screening,67.0,Passed
+592,290,Technical Interview,93.0,Passed
+593,290,HR Interview,82.0,Passed
+594,291,Screening,72.0,Passed
+595,291,Technical Interview,74.0,Passed
+596,291,HR Interview,62.0,Failed
+597,292,Screening,67.0,Passed
+598,292,Technical Interview,72.0,Passed
+599,292,HR Interview,41.0,Failed
+600,293,Screening,79.0,Passed
+601,293,Technical Interview,61.0,Passed
+602,293,HR Interview,67.0,Passed
+603,294,Screening,72.0,Passed
+604,294,Technical Interview,69.0,Passed
+605,294,HR Interview,67.0,Passed
+606,295,Screening,62.0,Passed
+607,295,Technical Interview,49.0,Failed
+608,296,Screening,76.0,Passed
+609,296,Technical Interview,80.0,Passed
+610,296,HR Interview,43.0,Failed
+611,297,Screening,68.0,Passed
+612,297,Technical Interview,55.0,Failed
+613,298,Screening,65.0,Passed
+614,298,Technical Interview,78.0,Passed
+615,298,HR Interview,52.0,Failed
+616,299,Screening,50.0,Failed
+617,300,Screening,65.0,Passed
+618,300,Technical Interview,67.0,Passed
+619,300,HR Interview,67.0,Passed
+620,301,Screening,47.0,Failed
+621,302,Screening,64.0,Passed
+622,302,Technical Interview,63.0,Passed
+623,302,HR Interview,55.0,Failed
+624,303,Screening,78.0,Passed
+625,303,Technical Interview,100.0,Passed
+626,303,HR Interview,66.0,Passed
+627,304,Screening,59.0,Passed
+628,304,Technical Interview,68.0,Passed
+629,304,HR Interview,58.0,Failed
+630,305,Screening,56.0,Passed
+631,305,Technical Interview,38.0,Failed
+632,306,Screening,34.0,Failed
+633,307,Screening,75.0,Passed
+634,307,Technical Interview,85.0,Passed
+635,307,HR Interview,54.0,Failed
+636,308,Screening,42.0,Failed
+637,309,Screening,53.0,Failed
+638,310,Screening,60.0,Passed
+639,310,Technical Interview,66.0,Passed
+640,310,HR Interview,46.0,Failed
+641,311,Screening,24.0,Failed
+642,312,Screening,64.0,Passed
+643,312,Technical Interview,17.0,Failed
+644,313,Screening,50.0,Failed
+645,314,Screening,45.0,Failed
+646,315,Screening,62.0,Passed
+647,315,Technical Interview,67.0,Passed
+648,315,HR Interview,55.0,Failed
+649,316,Screening,61.0,Passed
+650,316,Technical Interview,54.0,Failed
+651,317,Screening,73.0,Passed
+652,317,Technical Interview,92.0,Passed
+653,317,HR Interview,70.0,Passed
+654,318,Screening,47.0,Failed
+655,319,Screening,52.0,Failed
+656,320,Screening,47.0,Failed
+657,321,Screening,52.0,Failed
+658,322,Screening,81.0,Passed
+659,322,Technical Interview,62.0,Passed
+660,322,HR Interview,88.0,Passed
+661,323,Screening,61.0,Passed
+662,323,Technical Interview,36.0,Failed
+663,324,Screening,45.0,Failed
+664,325,Screening,68.0,Passed
+665,325,Technical Interview,87.0,Passed
+666,325,HR Interview,83.0,Passed
+667,326,Screening,65.0,Passed
+668,326,Technical Interview,57.0,Failed
+669,327,Screening,93.0,Passed
+670,327,Technical Interview,94.0,Passed
+671,327,HR Interview,85.0,Passed
+672,328,Screening,40.0,Failed
+673,329,Screening,79.0,Passed
+674,329,Technical Interview,74.0,Passed
+675,329,HR Interview,82.0,Passed
+676,330,Screening,50.0,Failed
+677,331,Screening,41.0,Failed
+678,332,Screening,63.0,Passed
+679,332,Technical Interview,64.0,Passed
+680,332,HR Interview,56.0,Failed
+681,333,Screening,67.0,Passed
+682,333,Technical Interview,73.0,Passed
+683,333,HR Interview,51.0,Failed
+684,334,Screening,66.0,Passed
+685,334,Technical Interview,60.0,Passed
+686,334,HR Interview,63.0,Failed
+687,335,Screening,67.0,Passed
+688,335,Technical Interview,88.0,Passed
+689,335,HR Interview,50.0,Failed
+690,336,Screening,65.0,Passed
+691,336,Technical Interview,88.0,Passed
+692,336,HR Interview,77.0,Passed
+693,337,Screening,56.0,Passed
+694,337,Technical Interview,51.0,Failed
+695,338,Screening,49.0,Failed
+696,339,Screening,77.0,Passed
+697,339,Technical Interview,73.0,Passed
+698,339,HR Interview,64.0,Failed
+699,340,Screening,59.0,Passed
+700,340,Technical Interview,61.0,Passed
+701,340,HR Interview,54.0,Failed
+702,341,Screening,56.0,Passed
+703,341,Technical Interview,71.0,Passed
+704,341,HR Interview,38.0,Failed
+705,342,Screening,50.0,Failed
+706,343,Screening,48.0,Failed
+707,344,Screening,77.0,Passed
+708,344,Technical Interview,47.0,Failed
+709,345,Screening,51.0,Failed
+710,346,Screening,43.0,Failed
+711,347,Screening,67.0,Passed
+712,347,Technical Interview,69.0,Passed
+713,347,HR Interview,51.0,Failed
+714,348,Screening,52.0,Failed
+715,349,Screening,71.0,Passed
+716,349,Technical Interview,78.0,Passed
+717,349,HR Interview,59.0,Failed
+718,350,Screening,57.0,Passed
+719,350,Technical Interview,79.0,Passed
+720,350,HR Interview,66.0,Passed
+721,351,Screening,55.0,Passed
+722,351,Technical Interview,23.0,Failed
+723,352,Screening,52.0,Failed
+724,353,Screening,52.0,Failed
+725,354,Screening,50.0,Failed
+726,355,Screening,79.0,Passed
+727,355,Technical Interview,80.0,Passed
+728,355,HR Interview,39.0,Failed
+729,356,Screening,68.0,Passed
+730,356,Technical Interview,66.0,Passed
+731,356,HR Interview,54.0,Failed
+732,357,Screening,47.0,Failed
+733,358,Screening,61.0,Passed
+734,358,Technical Interview,37.0,Failed
+735,359,Screening,32.0,Failed
+736,360,Screening,52.0,Failed
+737,361,Screening,53.0,Failed
+738,362,Screening,62.0,Passed
+739,362,Technical Interview,53.0,Failed
+740,363,Screening,84.0,Passed
+741,363,Technical Interview,81.0,Passed
+742,363,HR Interview,79.0,Passed
+743,364,Screening,62.0,Passed
+744,364,Technical Interview,50.0,Failed
+745,365,Screening,62.0,Passed
+746,365,Technical Interview,52.0,Failed
+747,366,Screening,70.0,Passed
+748,366,Technical Interview,68.0,Passed
+749,366,HR Interview,99.0,Passed
+750,367,Screening,37.0,Failed
+751,368,Screening,40.0,Failed
+752,369,Screening,61.0,Passed
+753,369,Technical Interview,68.0,Passed
+754,369,HR Interview,68.0,Passed
+755,370,Screening,30.0,Failed
+756,371,Screening,64.0,Passed
+757,371,Technical Interview,72.0,Passed
+758,371,HR Interview,68.0,Passed
+759,372,Screening,55.0,Passed
+760,372,Technical Interview,99.0,Passed
+761,372,HR Interview,81.0,Passed
+762,373,Screening,63.0,Passed
+763,373,Technical Interview,53.0,Failed
+764,374,Screening,47.0,Failed
+765,375,Screening,44.0,Failed
+766,376,Screening,51.0,Failed
+767,377,Screening,51.0,Failed
+768,378,Screening,58.0,Passed
+769,378,Technical Interview,55.0,Failed
+770,379,Screening,46.0,Failed
+771,380,Screening,65.0,Passed
+772,380,Technical Interview,44.0,Failed
+773,381,Screening,55.0,Passed
+774,381,Technical Interview,66.0,Passed
+775,381,HR Interview,53.0,Failed
+776,382,Screening,74.0,Passed
+777,382,Technical Interview,92.0,Passed
+778,382,HR Interview,79.0,Passed
+779,383,Screening,65.0,Passed
+780,383,Technical Interview,60.0,Passed
+781,383,HR Interview,67.0,Passed
+782,384,Screening,60.0,Passed
+783,384,Technical Interview,39.0,Failed
+784,385,Screening,78.0,Passed
+785,385,Technical Interview,99.0,Passed
+786,385,HR Interview,68.0,Passed
+787,386,Screening,59.0,Passed
+788,386,Technical Interview,57.0,Failed
+789,387,Screening,60.0,Passed
+790,387,Technical Interview,66.0,Passed
+791,387,HR Interview,65.0,Passed
+792,388,Screening,53.0,Failed
+793,389,Screening,30.0,Failed
+794,390,Screening,30.0,Failed
+795,391,Screening,61.0,Passed
+796,391,Technical Interview,67.0,Passed
+797,391,HR Interview,53.0,Failed
+798,392,Screening,63.0,Passed
+799,392,Technical Interview,46.0,Failed
+800,393,Screening,59.0,Passed
+801,393,Technical Interview,35.0,Failed
+802,394,Screening,48.0,Failed
+803,395,Screening,62.0,Passed
+804,395,Technical Interview,19.0,Failed
+805,396,Screening,37.0,Failed
+806,397,Screening,32.0,Failed
+807,398,Screening,69.0,Passed
+808,398,Technical Interview,56.0,Failed
+809,399,Screening,55.0,Passed
+810,399,Technical Interview,49.0,Failed
+811,400,Screening,71.0,Passed
+812,400,Technical Interview,63.0,Passed
+813,400,HR Interview,39.0,Failed
+814,401,Screening,49.0,Failed
+815,402,Screening,59.0,Passed
+816,402,Technical Interview,50.0,Failed
+817,403,Screening,72.0,Passed
+818,403,Technical Interview,48.0,Failed
+819,404,Screening,58.0,Passed
+820,404,Technical Interview,63.0,Passed
+821,404,HR Interview,66.0,Passed
+822,405,Screening,58.0,Passed
+823,405,Technical Interview,61.0,Passed
+824,405,HR Interview,59.0,Failed
+825,406,Screening,85.0,Passed
+826,406,Technical Interview,67.0,Passed
+827,406,HR Interview,48.0,Failed
+828,407,Screening,64.0,Passed
+829,407,Technical Interview,41.0,Failed
+830,408,Screening,37.0,Failed
+831,409,Screening,66.0,Passed
+832,409,Technical Interview,42.0,Failed
+833,410,Screening,56.0,Passed
+834,410,Technical Interview,84.0,Passed
+835,410,HR Interview,44.0,Failed
+836,411,Screening,49.0,Failed
+837,412,Screening,62.0,Passed
+838,412,Technical Interview,49.0,Failed
+839,413,Screening,85.0,Passed
+840,413,Technical Interview,79.0,Passed
+841,413,HR Interview,52.0,Failed
+842,414,Screening,48.0,Failed
+843,415,Screening,60.0,Passed
+844,415,Technical Interview,63.0,Passed
+845,415,HR Interview,70.0,Passed
+846,416,Screening,82.0,Passed
+847,416,Technical Interview,58.0,Failed
+848,417,Screening,48.0,Failed
+849,418,Screening,58.0,Passed
+850,418,Technical Interview,75.0,Passed
+851,418,HR Interview,64.0,Failed
+852,419,Screening,78.0,Passed
+853,419,Technical Interview,93.0,Passed
+854,419,HR Interview,69.0,Passed
+855,420,Screening,58.0,Passed
+856,420,Technical Interview,97.0,Passed
+857,420,HR Interview,50.0,Failed
+858,421,Screening,63.0,Passed
+859,421,Technical Interview,70.0,Passed
+860,421,HR Interview,61.0,Failed
+861,422,Screening,64.0,Passed
+862,422,Technical Interview,73.0,Passed
+863,422,HR Interview,80.0,Passed
+864,423,Screening,63.0,Passed
+865,423,Technical Interview,48.0,Failed
+866,424,Screening,60.0,Passed
+867,424,Technical Interview,62.0,Passed
+868,424,HR Interview,58.0,Failed
+869,425,Screening,68.0,Passed
+870,425,Technical Interview,95.0,Passed
+871,425,HR Interview,64.0,Failed
+872,426,Screening,65.0,Passed
+873,426,Technical Interview,58.0,Failed
+874,427,Screening,70.0,Passed
+875,427,Technical Interview,51.0,Failed
+876,428,Screening,83.0,Passed
+877,428,Technical Interview,74.0,Passed
+878,428,HR Interview,51.0,Failed
+879,429,Screening,55.0,Passed
+880,429,Technical Interview,73.0,Passed
+881,429,HR Interview,47.0,Failed
+882,430,Screening,53.0,Failed
+883,431,Screening,67.0,Passed
+884,431,Technical Interview,60.0,Passed
+885,431,HR Interview,53.0,Failed
+886,432,Screening,42.0,Failed
+887,433,Screening,55.0,Passed
+888,433,Technical Interview,61.0,Passed
+889,433,HR Interview,67.0,Passed
+890,434,Screening,36.0,Failed
+891,435,Screening,52.0,Failed
+892,436,Screening,64.0,Passed
+893,436,Technical Interview,48.0,Failed
+894,437,Screening,27.0,Failed
+895,438,Screening,50.0,Failed
+896,439,Screening,60.0,Passed
+897,439,Technical Interview,51.0,Failed
+898,440,Screening,72.0,Passed
+899,440,Technical Interview,57.0,Failed
+900,441,Screening,64.0,Passed
+901,441,Technical Interview,78.0,Passed
+902,441,HR Interview,65.0,Passed
+903,442,Screening,70.0,Passed
+904,442,Technical Interview,84.0,Passed
+905,442,HR Interview,48.0,Failed
+906,443,Screening,44.0,Failed
+907,444,Screening,64.0,Passed
+908,444,Technical Interview,68.0,Passed
+909,444,HR Interview,54.0,Failed
+910,445,Screening,73.0,Passed
+911,445,Technical Interview,100.0,Passed
+912,445,HR Interview,76.0,Passed
+913,446,Screening,55.0,Passed
+914,446,Technical Interview,47.0,Failed
+915,447,Screening,59.0,Passed
+916,447,Technical Interview,52.0,Failed
+917,448,Screening,51.0,Failed
+918,449,Screening,52.0,Failed
+919,450,Screening,39.0,Failed
+920,451,Screening,56.0,Passed
+921,451,Technical Interview,59.0,Failed
+922,452,Screening,65.0,Passed
+923,452,Technical Interview,76.0,Passed
+924,452,HR Interview,89.0,Passed
+925,453,Screening,58.0,Passed
+926,453,Technical Interview,68.0,Passed
+927,453,HR Interview,44.0,Failed
+928,454,Screening,58.0,Passed
+929,454,Technical Interview,49.0,Failed
+930,455,Screening,55.0,Passed
+931,455,Technical Interview,67.0,Passed
+932,455,HR Interview,43.0,Failed
+933,456,Screening,63.0,Passed
+934,456,Technical Interview,51.0,Failed
+935,457,Screening,46.0,Failed
+936,458,Screening,53.0,Failed
+937,459,Screening,98.0,Passed
+938,459,Technical Interview,100.0,Passed
+939,459,HR Interview,86.0,Passed
+940,460,Screening,40.0,Failed
+941,461,Screening,79.0,Passed
+942,461,Technical Interview,96.0,Passed
+943,461,HR Interview,80.0,Passed
+944,462,Screening,41.0,Failed
+945,463,Screening,74.0,Passed
+946,463,Technical Interview,73.0,Passed
+947,463,HR Interview,84.0,Passed
+948,464,Screening,69.0,Passed
+949,464,Technical Interview,78.0,Passed
+950,464,HR Interview,64.0,Failed
+951,465,Screening,54.0,Failed
+952,466,Screening,49.0,Failed
+953,467,Screening,59.0,Passed
+954,467,Technical Interview,47.0,Failed
+955,468,Screening,46.0,Failed
+956,469,Screening,79.0,Passed
+957,469,Technical Interview,68.0,Passed
+958,469,HR Interview,36.0,Failed
+959,470,Screening,43.0,Failed
+960,471,Screening,47.0,Failed
+961,472,Screening,54.0,Failed
+962,473,Screening,49.0,Failed
+963,474,Screening,87.0,Passed
+964,474,Technical Interview,77.0,Passed
+965,474,HR Interview,52.0,Failed
+966,475,Screening,78.0,Passed
+967,475,Technical Interview,61.0,Passed
+968,475,HR Interview,64.0,Failed
+969,476,Screening,67.0,Passed
+970,476,Technical Interview,65.0,Passed
+971,476,HR Interview,63.0,Failed
+972,477,Screening,56.0,Passed
+973,477,Technical Interview,70.0,Passed
+974,477,HR Interview,60.0,Failed
+975,478,Screening,67.0,Passed
+976,478,Technical Interview,54.0,Failed
+977,479,Screening,56.0,Passed
+978,479,Technical Interview,53.0,Failed
+979,480,Screening,60.0,Passed
+980,480,Technical Interview,52.0,Failed
+981,481,Screening,57.0,Passed
+982,481,Technical Interview,53.0,Failed
+983,482,Screening,67.0,Passed
+984,482,Technical Interview,58.0,Failed
+985,483,Screening,50.0,Failed
+986,484,Screening,40.0,Failed
+987,485,Screening,58.0,Passed
+988,485,Technical Interview,43.0,Failed
+989,486,Screening,67.0,Passed
+990,486,Technical Interview,80.0,Passed
+991,486,HR Interview,51.0,Failed
+992,487,Screening,64.0,Passed
+993,487,Technical Interview,72.0,Passed
+994,487,HR Interview,45.0,Failed
+995,488,Screening,38.0,Failed
+996,489,Screening,69.0,Passed
+997,489,Technical Interview,49.0,Failed
+998,490,Screening,60.0,Passed
+999,490,Technical Interview,66.0,Passed
+1000,490,HR Interview,56.0,Failed
+1001,491,Screening,61.0,Passed
+1002,491,Technical Interview,72.0,Passed
+1003,491,HR Interview,58.0,Failed
+1004,492,Screening,50.0,Failed
+1005,493,Screening,59.0,Passed
+1006,493,Technical Interview,24.0,Failed
+1007,494,Screening,59.0,Passed
+1008,494,Technical Interview,68.0,Passed
+1009,494,HR Interview,53.0,Failed
+1010,495,Screening,60.0,Passed
+1011,495,Technical Interview,66.0,Passed
+1012,495,HR Interview,76.0,Passed
+1013,496,Screening,67.0,Passed
+1014,496,Technical Interview,45.0,Failed
+1015,497,Screening,59.0,Passed
+1016,497,Technical Interview,49.0,Failed
+1017,498,Screening,55.0,Passed
+1018,498,Technical Interview,56.0,Failed
+1019,499,Screening,65.0,Passed
+1020,499,Technical Interview,71.0,Passed
+1021,499,HR Interview,78.0,Passed
+1022,500,Screening,96.0,Passed
+1023,500,Technical Interview,100.0,Passed
+1024,500,HR Interview,100.0,Passed
+1025,501,Screening,66.0,Passed
+1026,501,Technical Interview,48.0,Failed
+1027,502,Screening,47.0,Failed
+1028,503,Screening,76.0,Passed
+1029,503,Technical Interview,74.0,Passed
+1030,503,HR Interview,44.0,Failed
+1031,504,Screening,53.0,Failed
+1032,505,Screening,79.0,Passed
+1033,505,Technical Interview,80.0,Passed
+1034,505,HR Interview,47.0,Failed
+1035,506,Screening,47.0,Failed
+1036,507,Screening,44.0,Failed
+1037,508,Screening,57.0,Passed
+1038,508,Technical Interview,60.0,Passed
+1039,508,HR Interview,81.0,Passed
+1040,509,Screening,65.0,Passed
+1041,509,Technical Interview,58.0,Failed
+1042,510,Screening,69.0,Passed
+1043,510,Technical Interview,55.0,Failed
+1044,511,Screening,86.0,Passed
+1045,511,Technical Interview,70.0,Passed
+1046,511,HR Interview,82.0,Passed
+1047,512,Screening,85.0,Passed
+1048,512,Technical Interview,99.0,Passed
+1049,512,HR Interview,66.0,Passed
+1050,513,Screening,48.0,Failed
+1051,514,Screening,53.0,Failed
+1052,515,Screening,52.0,Failed
+1053,516,Screening,63.0,Passed
+1054,516,Technical Interview,53.0,Failed
+1055,517,Screening,41.0,Failed
+1056,518,Screening,66.0,Passed
+1057,518,Technical Interview,53.0,Failed
+1058,519,Screening,49.0,Failed
+1059,520,Screening,84.0,Passed
+1060,520,Technical Interview,81.0,Passed
+1061,520,HR Interview,50.0,Failed
+1062,521,Screening,90.0,Passed
+1063,521,Technical Interview,97.0,Passed
+1064,521,HR Interview,73.0,Passed
+1065,522,Screening,57.0,Passed
+1066,522,Technical Interview,63.0,Passed
+1067,522,HR Interview,62.0,Failed
+1068,523,Screening,44.0,Failed
+1069,524,Screening,45.0,Failed
+1070,525,Screening,63.0,Passed
+1071,525,Technical Interview,63.0,Passed
+1072,525,HR Interview,39.0,Failed
+1073,526,Screening,97.0,Passed
+1074,526,Technical Interview,100.0,Passed
+1075,526,HR Interview,64.0,Failed
+1076,527,Screening,57.0,Passed
+1077,527,Technical Interview,79.0,Passed
+1078,527,HR Interview,56.0,Failed
+1079,528,Screening,48.0,Failed
+1080,529,Screening,68.0,Passed
+1081,529,Technical Interview,54.0,Failed
+1082,530,Screening,58.0,Passed
+1083,530,Technical Interview,52.0,Failed
+1084,531,Screening,45.0,Failed
+1085,532,Screening,59.0,Passed
+1086,532,Technical Interview,50.0,Failed
+1087,533,Screening,58.0,Passed
+1088,533,Technical Interview,58.0,Failed
+1089,534,Screening,47.0,Failed
+1090,535,Screening,53.0,Failed
+1091,536,Screening,71.0,Passed
+1092,536,Technical Interview,65.0,Passed
+1093,536,HR Interview,64.0,Failed
+1094,537,Screening,81.0,Passed
+1095,537,Technical Interview,88.0,Passed
+1096,537,HR Interview,76.0,Passed
+1097,538,Screening,67.0,Passed
+1098,538,Technical Interview,85.0,Passed
+1099,538,HR Interview,87.0,Passed
+1100,539,Screening,53.0,Failed
+1101,540,Screening,49.0,Failed
+1102,541,Screening,61.0,Passed
+1103,541,Technical Interview,47.0,Failed
+1104,542,Screening,69.0,Passed
+1105,542,Technical Interview,48.0,Failed
+1106,543,Screening,47.0,Failed
+1107,544,Screening,71.0,Passed
+1108,544,Technical Interview,65.0,Passed
+1109,544,HR Interview,48.0,Failed
+1110,545,Screening,62.0,Passed
+1111,545,Technical Interview,44.0,Failed
+1112,546,Screening,33.0,Failed
+1113,547,Screening,50.0,Failed
+1114,548,Screening,76.0,Passed
+1115,548,Technical Interview,74.0,Passed
+1116,548,HR Interview,44.0,Failed
+1117,549,Screening,66.0,Passed
+1118,549,Technical Interview,90.0,Passed
+1119,549,HR Interview,71.0,Passed
+1120,550,Screening,51.0,Failed
+1121,551,Screening,100.0,Passed
+1122,551,Technical Interview,81.0,Passed
+1123,551,HR Interview,62.0,Failed
+1124,552,Screening,59.0,Passed
+1125,552,Technical Interview,83.0,Passed
+1126,552,HR Interview,77.0,Passed
+1127,553,Screening,67.0,Passed
+1128,553,Technical Interview,68.0,Passed
+1129,553,HR Interview,62.0,Failed
+1130,554,Screening,67.0,Passed
+1131,554,Technical Interview,51.0,Failed
+1132,555,Screening,72.0,Passed
+1133,555,Technical Interview,59.0,Failed
+1134,556,Screening,49.0,Failed
+1135,557,Screening,51.0,Failed
+1136,558,Screening,56.0,Passed
+1137,558,Technical Interview,47.0,Failed
+1138,559,Screening,54.0,Failed
+1139,560,Screening,60.0,Passed
+1140,560,Technical Interview,56.0,Failed
+1141,561,Screening,52.0,Failed
+1142,562,Screening,54.0,Failed
+1143,563,Screening,56.0,Passed
+1144,563,Technical Interview,55.0,Failed
+1145,564,Screening,73.0,Passed
+1146,564,Technical Interview,78.0,Passed
+1147,564,HR Interview,66.0,Passed
+1148,565,Screening,72.0,Passed
+1149,565,Technical Interview,53.0,Failed
+1150,566,Screening,51.0,Failed
+1151,567,Screening,89.0,Passed
+1152,567,Technical Interview,65.0,Passed
+1153,567,HR Interview,76.0,Passed
+1154,568,Screening,58.0,Passed
+1155,568,Technical Interview,63.0,Passed
+1156,568,HR Interview,66.0,Passed
+1157,569,Screening,58.0,Passed
+1158,569,Technical Interview,56.0,Failed
+1159,570,Screening,67.0,Passed
+1160,570,Technical Interview,58.0,Failed
+1161,571,Screening,34.0,Failed
+1162,572,Screening,59.0,Passed
+1163,572,Technical Interview,77.0,Passed
+1164,572,HR Interview,60.0,Failed
+1165,573,Screening,64.0,Passed
+1166,573,Technical Interview,59.0,Failed
+1167,574,Screening,65.0,Passed
+1168,574,Technical Interview,56.0,Failed
+1169,575,Screening,62.0,Passed
+1170,575,Technical Interview,55.0,Failed
+1171,576,Screening,37.0,Failed
+1172,577,Screening,49.0,Failed
+1173,578,Screening,81.0,Passed
+1174,578,Technical Interview,75.0,Passed
+1175,578,HR Interview,59.0,Failed
+1176,579,Screening,53.0,Failed
+1177,580,Screening,53.0,Failed
+1178,581,Screening,50.0,Failed
+1179,582,Screening,36.0,Failed
+1180,583,Screening,87.0,Passed
+1181,583,Technical Interview,85.0,Passed
+1182,583,HR Interview,82.0,Passed
+1183,584,Screening,61.0,Passed
+1184,584,Technical Interview,64.0,Passed
+1185,584,HR Interview,37.0,Failed
+1186,585,Screening,72.0,Passed
+1187,585,Technical Interview,74.0,Passed
+1188,585,HR Interview,59.0,Failed
+1189,586,Screening,56.0,Passed
+1190,586,Technical Interview,85.0,Passed
+1191,586,HR Interview,53.0,Failed
+1192,587,Screening,54.0,Failed
+1193,588,Screening,53.0,Failed
+1194,589,Screening,41.0,Failed
+1195,590,Screening,66.0,Passed
+1196,590,Technical Interview,49.0,Failed
+1197,591,Screening,37.0,Failed
+1198,592,Screening,60.0,Passed
+1199,592,Technical Interview,45.0,Failed
+1200,593,Screening,57.0,Passed
+1201,593,Technical Interview,56.0,Failed
+1202,594,Screening,57.0,Passed
+1203,594,Technical Interview,54.0,Failed
+1204,595,Screening,79.0,Passed
+1205,595,Technical Interview,70.0,Passed
+1206,595,HR Interview,49.0,Failed
+1207,596,Screening,37.0,Failed
+1208,597,Screening,100.0,Passed
+1209,597,Technical Interview,44.0,Failed
+1210,598,Screening,70.0,Passed
+1211,598,Technical Interview,84.0,Passed
+1212,598,HR Interview,60.0,Failed
+1213,599,Screening,67.0,Passed
+1214,599,Technical Interview,85.0,Passed
+1215,599,HR Interview,59.0,Failed
+1216,600,Screening,49.0,Failed
+1217,601,Screening,74.0,Passed
+1218,601,Technical Interview,75.0,Passed
+1219,601,HR Interview,66.0,Passed
+1220,602,Screening,84.0,Passed
+1221,602,Technical Interview,90.0,Passed
+1222,602,HR Interview,70.0,Passed
+1223,603,Screening,48.0,Failed
+1224,604,Screening,50.0,Failed
+1225,605,Screening,64.0,Passed
+1226,605,Technical Interview,59.0,Failed
+1227,606,Screening,39.0,Failed
+1228,607,Screening,47.0,Failed
+1229,608,Screening,41.0,Failed
+1230,609,Screening,52.0,Failed
+1231,610,Screening,48.0,Failed
+1232,611,Screening,40.0,Failed
+1233,612,Screening,58.0,Passed
+1234,612,Technical Interview,52.0,Failed
+1235,613,Screening,67.0,Passed
+1236,613,Technical Interview,67.0,Passed
+1237,613,HR Interview,77.0,Passed
+1238,614,Screening,79.0,Passed
+1239,614,Technical Interview,48.0,Failed
+1240,615,Screening,62.0,Passed
+1241,615,Technical Interview,52.0,Failed
+1242,616,Screening,70.0,Passed
+1243,616,Technical Interview,44.0,Failed
+1244,617,Screening,91.0,Passed
+1245,617,Technical Interview,97.0,Passed
+1246,617,HR Interview,81.0,Passed
+1247,618,Screening,64.0,Passed
+1248,618,Technical Interview,75.0,Passed
+1249,618,HR Interview,43.0,Failed
+1250,619,Screening,54.0,Failed
+1251,620,Screening,44.0,Failed
+1252,621,Screening,59.0,Passed
+1253,621,Technical Interview,55.0,Failed
+1254,622,Screening,28.0,Failed
+1255,623,Screening,47.0,Failed
+1256,624,Screening,67.0,Passed
+1257,624,Technical Interview,64.0,Passed
+1258,624,HR Interview,49.0,Failed
+1259,625,Screening,43.0,Failed
+1260,626,Screening,66.0,Passed
+1261,626,Technical Interview,73.0,Passed
+1262,626,HR Interview,70.0,Passed
+1263,627,Screening,40.0,Failed
+1264,628,Screening,90.0,Passed
+1265,628,Technical Interview,96.0,Passed
+1266,628,HR Interview,63.0,Failed
+1267,629,Screening,79.0,Passed
+1268,629,Technical Interview,62.0,Passed
+1269,629,HR Interview,61.0,Failed
+1270,630,Screening,49.0,Failed
+1271,631,Screening,51.0,Failed
+1272,632,Screening,41.0,Failed
+1273,633,Screening,61.0,Passed
+1274,633,Technical Interview,54.0,Failed
+1275,634,Screening,63.0,Passed
+1276,634,Technical Interview,62.0,Passed
+1277,634,HR Interview,57.0,Failed
+1278,635,Screening,66.0,Passed
+1279,635,Technical Interview,63.0,Passed
+1280,635,HR Interview,78.0,Passed
+1281,636,Screening,54.0,Failed
+1282,637,Screening,43.0,Failed
+1283,638,Screening,73.0,Passed
+1284,638,Technical Interview,79.0,Passed
+1285,638,HR Interview,46.0,Failed
+1286,639,Screening,46.0,Failed
+1287,640,Screening,58.0,Passed
+1288,640,Technical Interview,58.0,Failed
+1289,641,Screening,66.0,Passed
+1290,641,Technical Interview,68.0,Passed
+1291,641,HR Interview,62.0,Failed
+1292,642,Screening,42.0,Failed
+1293,643,Screening,30.0,Failed
+1294,644,Screening,77.0,Passed
+1295,644,Technical Interview,97.0,Passed
+1296,644,HR Interview,81.0,Passed
+1297,645,Screening,73.0,Passed
+1298,645,Technical Interview,55.0,Failed
+1299,646,Screening,73.0,Passed
+1300,646,Technical Interview,44.0,Failed
+1301,647,Screening,70.0,Passed
+1302,647,Technical Interview,35.0,Failed
+1303,648,Screening,69.0,Passed
+1304,648,Technical Interview,55.0,Failed
+1305,649,Screening,41.0,Failed
+1306,650,Screening,54.0,Failed
+1307,651,Screening,46.0,Failed
+1308,652,Screening,58.0,Passed
+1309,652,Technical Interview,70.0,Passed
+1310,652,HR Interview,51.0,Failed
+1311,653,Screening,66.0,Passed
+1312,653,Technical Interview,62.0,Passed
+1313,653,HR Interview,77.0,Passed
+1314,654,Screening,60.0,Passed
+1315,654,Technical Interview,64.0,Passed
+1316,654,HR Interview,59.0,Failed
+1317,655,Screening,57.0,Passed
+1318,655,Technical Interview,76.0,Passed
+1319,655,HR Interview,68.0,Passed
+1320,656,Screening,51.0,Failed
+1321,657,Screening,62.0,Passed
+1322,657,Technical Interview,74.0,Passed
+1323,657,HR Interview,48.0,Failed
+1324,658,Screening,65.0,Passed
+1325,658,Technical Interview,76.0,Passed
+1326,658,HR Interview,58.0,Failed
+1327,659,Screening,39.0,Failed
+1328,660,Screening,63.0,Passed
+1329,660,Technical Interview,27.0,Failed
+1330,661,Screening,77.0,Passed
+1331,661,Technical Interview,100.0,Passed
+1332,661,HR Interview,58.0,Failed
+1333,662,Screening,62.0,Passed
+1334,662,Technical Interview,66.0,Passed
+1335,662,HR Interview,59.0,Failed
+1336,663,Screening,55.0,Passed
+1337,663,Technical Interview,61.0,Passed
+1338,663,HR Interview,36.0,Failed
+1339,664,Screening,71.0,Passed
+1340,664,Technical Interview,54.0,Failed
+1341,665,Screening,51.0,Failed
+1342,666,Screening,63.0,Passed
+1343,666,Technical Interview,47.0,Failed
+1344,667,Screening,62.0,Passed
+1345,667,Technical Interview,48.0,Failed
+1346,668,Screening,68.0,Passed
+1347,668,Technical Interview,49.0,Failed
+1348,669,Screening,41.0,Failed
+1349,670,Screening,66.0,Passed
+1350,670,Technical Interview,65.0,Passed
+1351,670,HR Interview,53.0,Failed
+1352,671,Screening,49.0,Failed
+1353,672,Screening,52.0,Failed
+1354,673,Screening,48.0,Failed
+1355,674,Screening,66.0,Passed
+1356,674,Technical Interview,66.0,Passed
+1357,674,HR Interview,59.0,Failed
+1358,675,Screening,59.0,Passed
+1359,675,Technical Interview,68.0,Passed
+1360,675,HR Interview,46.0,Failed
+1361,676,Screening,80.0,Passed
+1362,676,Technical Interview,86.0,Passed
+1363,676,HR Interview,80.0,Passed
+1364,677,Screening,51.0,Failed
+1365,678,Screening,43.0,Failed
+1366,679,Screening,70.0,Passed
+1367,679,Technical Interview,74.0,Passed
+1368,679,HR Interview,65.0,Passed
+1369,680,Screening,45.0,Failed
+1370,681,Screening,45.0,Failed
+1371,682,Screening,72.0,Passed
+1372,682,Technical Interview,53.0,Failed
+1373,683,Screening,63.0,Passed
+1374,683,Technical Interview,79.0,Passed
+1375,683,HR Interview,74.0,Passed
+1376,684,Screening,54.0,Failed
+1377,685,Screening,47.0,Failed
+1378,686,Screening,45.0,Failed
+1379,687,Screening,55.0,Passed
+1380,687,Technical Interview,71.0,Passed
+1381,687,HR Interview,58.0,Failed
+1382,688,Screening,29.0,Failed
+1383,689,Screening,67.0,Passed
+1384,689,Technical Interview,52.0,Failed
+1385,690,Screening,70.0,Passed
+1386,690,Technical Interview,81.0,Passed
+1387,690,HR Interview,74.0,Passed
+1388,691,Screening,55.0,Passed
+1389,691,Technical Interview,65.0,Passed
+1390,691,HR Interview,64.0,Failed
+1391,692,Screening,51.0,Failed
+1392,693,Screening,61.0,Passed
+1393,693,Technical Interview,67.0,Passed
+1394,693,HR Interview,48.0,Failed
+1395,694,Screening,62.0,Passed
+1396,694,Technical Interview,55.0,Failed
+1397,695,Screening,54.0,Failed
+1398,696,Screening,57.0,Passed
+1399,696,Technical Interview,44.0,Failed
+1400,697,Screening,71.0,Passed
+1401,697,Technical Interview,78.0,Passed
+1402,697,HR Interview,61.0,Failed
+1403,698,Screening,36.0,Failed
+1404,699,Screening,55.0,Passed
+1405,699,Technical Interview,71.0,Passed
+1406,699,HR Interview,54.0,Failed
+1407,700,Screening,49.0,Failed
+1408,701,Screening,53.0,Failed
+1409,702,Screening,85.0,Passed
+1410,702,Technical Interview,100.0,Passed
+1411,702,HR Interview,90.0,Passed
+1412,703,Screening,71.0,Passed
+1413,703,Technical Interview,59.0,Failed
+1414,704,Screening,60.0,Passed
+1415,704,Technical Interview,82.0,Passed
+1416,704,HR Interview,83.0,Passed
+1417,705,Screening,76.0,Passed
+1418,705,Technical Interview,91.0,Passed
+1419,705,HR Interview,67.0,Passed
+1420,706,Screening,40.0,Failed
+1421,707,Screening,61.0,Passed
+1422,707,Technical Interview,71.0,Passed
+1423,707,HR Interview,59.0,Failed
+1424,708,Screening,59.0,Passed
+1425,708,Technical Interview,50.0,Failed
+1426,709,Screening,69.0,Passed
+1427,709,Technical Interview,74.0,Passed
+1428,709,HR Interview,66.0,Passed
+1429,710,Screening,64.0,Passed
+1430,710,Technical Interview,51.0,Failed
+1431,711,Screening,42.0,Failed
+1432,712,Screening,58.0,Passed
+1433,712,Technical Interview,58.0,Failed
+1434,713,Screening,55.0,Passed
+1435,713,Technical Interview,53.0,Failed
+1436,714,Screening,62.0,Passed
+1437,714,Technical Interview,79.0,Passed
+1438,714,HR Interview,46.0,Failed
+1439,715,Screening,73.0,Passed
+1440,715,Technical Interview,91.0,Passed
+1441,715,HR Interview,68.0,Passed
+1442,716,Screening,56.0,Passed
+1443,716,Technical Interview,52.0,Failed
+1444,717,Screening,33.0,Failed
+1445,718,Screening,63.0,Passed
+1446,718,Technical Interview,65.0,Passed
+1447,718,HR Interview,54.0,Failed
+1448,719,Screening,51.0,Failed
+1449,720,Screening,75.0,Passed
+1450,720,Technical Interview,90.0,Passed
+1451,720,HR Interview,82.0,Passed
+1452,721,Screening,68.0,Passed
+1453,721,Technical Interview,76.0,Passed
+1454,721,HR Interview,69.0,Passed
+1455,722,Screening,49.0,Failed
+1456,723,Screening,67.0,Passed
+1457,723,Technical Interview,85.0,Passed
+1458,723,HR Interview,53.0,Failed
+1459,724,Screening,65.0,Passed
+1460,724,Technical Interview,64.0,Passed
+1461,724,HR Interview,67.0,Passed
+1462,725,Screening,81.0,Passed
+1463,725,Technical Interview,55.0,Failed
+1464,726,Screening,56.0,Passed
+1465,726,Technical Interview,60.0,Passed
+1466,726,HR Interview,62.0,Failed
+1467,727,Screening,43.0,Failed
+1468,728,Screening,46.0,Failed
+1469,729,Screening,48.0,Failed
+1470,730,Screening,100.0,Passed
+1471,730,Technical Interview,99.0,Passed
+1472,730,HR Interview,62.0,Failed
+1473,731,Screening,66.0,Passed
+1474,731,Technical Interview,66.0,Passed
+1475,731,HR Interview,83.0,Passed
+1476,732,Screening,67.0,Passed
+1477,732,Technical Interview,78.0,Passed
+1478,732,HR Interview,54.0,Failed
+1479,733,Screening,49.0,Failed
+1480,734,Screening,31.0,Failed
+1481,735,Screening,63.0,Passed
+1482,735,Technical Interview,68.0,Passed
+1483,735,HR Interview,44.0,Failed
+1484,736,Screening,54.0,Failed
+1485,737,Screening,75.0,Passed
+1486,737,Technical Interview,76.0,Passed
+1487,737,HR Interview,48.0,Failed
+1488,738,Screening,59.0,Passed
+1489,738,Technical Interview,71.0,Passed
+1490,738,HR Interview,49.0,Failed
+1491,739,Screening,52.0,Failed
+1492,740,Screening,44.0,Failed
+1493,741,Screening,38.0,Failed
+1494,742,Screening,55.0,Passed
+1495,742,Technical Interview,68.0,Passed
+1496,742,HR Interview,36.0,Failed
+1497,743,Screening,48.0,Failed
+1498,744,Screening,52.0,Failed
+1499,745,Screening,49.0,Failed
+1500,746,Screening,61.0,Passed
+1501,746,Technical Interview,49.0,Failed
+1502,747,Screening,67.0,Passed
+1503,747,Technical Interview,45.0,Failed
+1504,748,Screening,73.0,Passed
+1505,748,Technical Interview,78.0,Passed
+1506,748,HR Interview,67.0,Passed
+1507,749,Screening,44.0,Failed
+1508,750,Screening,69.0,Passed
+1509,750,Technical Interview,93.0,Passed
+1510,750,HR Interview,61.0,Failed
+1511,751,Screening,57.0,Passed
+1512,751,Technical Interview,58.0,Failed
+1513,752,Screening,82.0,Passed
+1514,752,Technical Interview,54.0,Failed
+1515,753,Screening,62.0,Passed
+1516,753,Technical Interview,75.0,Passed
+1517,753,HR Interview,67.0,Passed
+1518,754,Screening,54.0,Failed
+1519,755,Screening,68.0,Passed
+1520,755,Technical Interview,42.0,Failed
+1521,756,Screening,64.0,Passed
+1522,756,Technical Interview,47.0,Failed
+1523,757,Screening,46.0,Failed
+1524,758,Screening,73.0,Passed
+1525,758,Technical Interview,82.0,Passed
+1526,758,HR Interview,58.0,Failed
+1527,759,Screening,64.0,Passed
+1528,759,Technical Interview,87.0,Passed
+1529,759,HR Interview,57.0,Failed
+1530,760,Screening,83.0,Passed
+1531,760,Technical Interview,70.0,Passed
+1532,760,HR Interview,44.0,Failed
+1533,761,Screening,39.0,Failed
+1534,762,Screening,46.0,Failed
+1535,763,Screening,77.0,Passed
+1536,763,Technical Interview,75.0,Passed
+1537,763,HR Interview,55.0,Failed
+1538,764,Screening,75.0,Passed
+1539,764,Technical Interview,52.0,Failed
+1540,765,Screening,65.0,Passed
+1541,765,Technical Interview,71.0,Passed
+1542,765,HR Interview,58.0,Failed
+1543,766,Screening,74.0,Passed
+1544,766,Technical Interview,60.0,Passed
+1545,766,HR Interview,62.0,Failed
+1546,767,Screening,74.0,Passed
+1547,767,Technical Interview,95.0,Passed
+1548,767,HR Interview,63.0,Failed
+1549,768,Screening,49.0,Failed
+1550,769,Screening,47.0,Failed
+1551,770,Screening,60.0,Passed
+1552,770,Technical Interview,60.0,Passed
+1553,770,HR Interview,31.0,Failed
+1554,771,Screening,64.0,Passed
+1555,771,Technical Interview,49.0,Failed
+1556,772,Screening,51.0,Failed
+1557,773,Screening,72.0,Passed
+1558,773,Technical Interview,69.0,Passed
+1559,773,HR Interview,38.0,Failed
+1560,774,Screening,48.0,Failed
+1561,775,Screening,56.0,Passed
+1562,775,Technical Interview,48.0,Failed
+1563,776,Screening,38.0,Failed
+1564,777,Screening,53.0,Failed
+1565,778,Screening,70.0,Passed
+1566,778,Technical Interview,42.0,Failed
+1567,779,Screening,51.0,Failed
+1568,780,Screening,63.0,Passed
+1569,780,Technical Interview,64.0,Passed
+1570,780,HR Interview,75.0,Passed
+1571,781,Screening,48.0,Failed
+1572,782,Screening,58.0,Passed
+1573,782,Technical Interview,50.0,Failed
+1574,783,Screening,59.0,Passed
+1575,783,Technical Interview,35.0,Failed
+1576,784,Screening,51.0,Failed
+1577,785,Screening,57.0,Passed
+1578,785,Technical Interview,93.0,Passed
+1579,785,HR Interview,74.0,Passed
+1580,786,Screening,47.0,Failed
+1581,787,Screening,57.0,Passed
+1582,787,Technical Interview,84.0,Passed
+1583,787,HR Interview,49.0,Failed
+1584,788,Screening,44.0,Failed
+1585,789,Screening,73.0,Passed
+1586,789,Technical Interview,72.0,Passed
+1587,789,HR Interview,72.0,Passed
+1588,790,Screening,25.0,Failed
+1589,791,Screening,45.0,Failed
+1590,792,Screening,54.0,Failed
+1591,793,Screening,56.0,Passed
+1592,793,Technical Interview,45.0,Failed
+1593,794,Screening,36.0,Failed
+1594,795,Screening,58.0,Passed
+1595,795,Technical Interview,43.0,Failed
+1596,796,Screening,78.0,Passed
+1597,796,Technical Interview,54.0,Failed
+1598,797,Screening,42.0,Failed
+1599,798,Screening,54.0,Failed
+1600,799,Screening,65.0,Passed
+1601,799,Technical Interview,47.0,Failed
+1602,800,Screening,58.0,Passed
+1603,800,Technical Interview,66.0,Passed
+1604,800,HR Interview,38.0,Failed
+1605,801,Screening,44.0,Failed
+1606,802,Screening,37.0,Failed
+1607,803,Screening,50.0,Failed
+1608,804,Screening,55.0,Passed
+1609,804,Technical Interview,44.0,Failed
+1610,805,Screening,44.0,Failed
+1611,806,Screening,35.0,Failed
+1612,807,Screening,62.0,Passed
+1613,807,Technical Interview,71.0,Passed
+1614,807,HR Interview,65.0,Passed
+1615,808,Screening,41.0,Failed
+1616,809,Screening,39.0,Failed
+1617,810,Screening,56.0,Passed
+1618,810,Technical Interview,57.0,Failed
+1619,811,Screening,59.0,Passed
+1620,811,Technical Interview,47.0,Failed
+1621,812,Screening,63.0,Passed
+1622,812,Technical Interview,73.0,Passed
+1623,812,HR Interview,69.0,Passed
+1624,813,Screening,32.0,Failed
+1625,814,Screening,68.0,Passed
+1626,814,Technical Interview,46.0,Failed
+1627,815,Screening,79.0,Passed
+1628,815,Technical Interview,72.0,Passed
+1629,815,HR Interview,67.0,Passed
+1630,816,Screening,58.0,Passed
+1631,816,Technical Interview,56.0,Failed
+1632,817,Screening,50.0,Failed
+1633,818,Screening,42.0,Failed
+1634,819,Screening,89.0,Passed
+1635,819,Technical Interview,92.0,Passed
+1636,819,HR Interview,59.0,Failed
+1637,820,Screening,45.0,Failed
+1638,821,Screening,72.0,Passed
+1639,821,Technical Interview,63.0,Passed
+1640,821,HR Interview,63.0,Failed
+1641,822,Screening,78.0,Passed
+1642,822,Technical Interview,81.0,Passed
+1643,822,HR Interview,58.0,Failed
+1644,823,Screening,56.0,Passed
+1645,823,Technical Interview,73.0,Passed
+1646,823,HR Interview,66.0,Passed
+1647,824,Screening,63.0,Passed
+1648,824,Technical Interview,61.0,Passed
+1649,824,HR Interview,85.0,Passed
+1650,825,Screening,50.0,Failed
+1651,826,Screening,64.0,Passed
+1652,826,Technical Interview,86.0,Passed
+1653,826,HR Interview,62.0,Failed
+1654,827,Screening,34.0,Failed
+1655,828,Screening,74.0,Passed
+1656,828,Technical Interview,93.0,Passed
+1657,828,HR Interview,89.0,Passed
+1658,829,Screening,74.0,Passed
+1659,829,Technical Interview,96.0,Passed
+1660,829,HR Interview,76.0,Passed
+1661,830,Screening,69.0,Passed
+1662,830,Technical Interview,56.0,Failed
+1663,831,Screening,54.0,Failed
+1664,832,Screening,53.0,Failed
+1665,833,Screening,43.0,Failed
+1666,834,Screening,67.0,Passed
+1667,834,Technical Interview,71.0,Passed
+1668,834,HR Interview,78.0,Passed
+1669,835,Screening,55.0,Passed
+1670,835,Technical Interview,70.0,Passed
+1671,835,HR Interview,54.0,Failed
+1672,836,Screening,67.0,Passed
+1673,836,Technical Interview,77.0,Passed
+1674,836,HR Interview,82.0,Passed
+1675,837,Screening,48.0,Failed
+1676,838,Screening,55.0,Passed
+1677,838,Technical Interview,47.0,Failed
+1678,839,Screening,54.0,Failed
+1679,840,Screening,80.0,Passed
+1680,840,Technical Interview,51.0,Failed
+1681,841,Screening,65.0,Passed
+1682,841,Technical Interview,70.0,Passed
+1683,841,HR Interview,66.0,Passed
+1684,842,Screening,39.0,Failed
+1685,843,Screening,28.0,Failed
+1686,844,Screening,70.0,Passed
+1687,844,Technical Interview,58.0,Failed
+1688,845,Screening,43.0,Failed
+1689,846,Screening,58.0,Passed
+1690,846,Technical Interview,62.0,Passed
+1691,846,HR Interview,69.0,Passed
+1692,847,Screening,63.0,Passed
+1693,847,Technical Interview,62.0,Passed
+1694,847,HR Interview,78.0,Passed
+1695,848,Screening,52.0,Failed
+1696,849,Screening,67.0,Passed
+1697,849,Technical Interview,85.0,Passed
+1698,849,HR Interview,71.0,Passed
+1699,850,Screening,59.0,Passed
+1700,850,Technical Interview,63.0,Passed
+1701,850,HR Interview,58.0,Failed
+1702,851,Screening,62.0,Passed
+1703,851,Technical Interview,84.0,Passed
+1704,851,HR Interview,71.0,Passed
+1705,852,Screening,73.0,Passed
+1706,852,Technical Interview,65.0,Passed
+1707,852,HR Interview,62.0,Failed
+1708,853,Screening,58.0,Passed
+1709,853,Technical Interview,24.0,Failed
+1710,854,Screening,68.0,Passed
+1711,854,Technical Interview,100.0,Passed
+1712,854,HR Interview,73.0,Passed
+1713,855,Screening,39.0,Failed
+1714,856,Screening,47.0,Failed
+1715,857,Screening,62.0,Passed
+1716,857,Technical Interview,36.0,Failed
+1717,858,Screening,43.0,Failed
+1718,859,Screening,72.0,Passed
+1719,859,Technical Interview,73.0,Passed
+1720,859,HR Interview,52.0,Failed
+1721,860,Screening,60.0,Passed
+1722,860,Technical Interview,44.0,Failed
+1723,861,Screening,62.0,Passed
+1724,861,Technical Interview,60.0,Passed
+1725,861,HR Interview,74.0,Passed
+1726,862,Screening,68.0,Passed
+1727,862,Technical Interview,86.0,Passed
+1728,862,HR Interview,52.0,Failed
+1729,863,Screening,69.0,Passed
+1730,863,Technical Interview,69.0,Passed
+1731,863,HR Interview,61.0,Failed
+1732,864,Screening,91.0,Passed
+1733,864,Technical Interview,96.0,Passed
+1734,864,HR Interview,86.0,Passed
+1735,865,Screening,54.0,Failed
+1736,866,Screening,62.0,Passed
+1737,866,Technical Interview,59.0,Failed
+1738,867,Screening,56.0,Passed
+1739,867,Technical Interview,58.0,Failed
+1740,868,Screening,52.0,Failed
+1741,869,Screening,58.0,Passed
+1742,869,Technical Interview,54.0,Failed
+1743,870,Screening,65.0,Passed
+1744,870,Technical Interview,68.0,Passed
+1745,870,HR Interview,55.0,Failed
+1746,871,Screening,61.0,Passed
+1747,871,Technical Interview,72.0,Passed
+1748,871,HR Interview,50.0,Failed
+1749,872,Screening,86.0,Passed
+1750,872,Technical Interview,67.0,Passed
+1751,872,HR Interview,63.0,Failed
+1752,873,Screening,70.0,Passed
+1753,873,Technical Interview,76.0,Passed
+1754,873,HR Interview,47.0,Failed
+1755,874,Screening,75.0,Passed
+1756,874,Technical Interview,56.0,Failed
+1757,875,Screening,81.0,Passed
+1758,875,Technical Interview,72.0,Passed
+1759,875,HR Interview,55.0,Failed
+1760,876,Screening,31.0,Failed
+1761,877,Screening,60.0,Passed
+1762,877,Technical Interview,55.0,Failed
+1763,878,Screening,77.0,Passed
+1764,878,Technical Interview,77.0,Passed
+1765,878,HR Interview,79.0,Passed
+1766,879,Screening,82.0,Passed
+1767,879,Technical Interview,81.0,Passed
+1768,879,HR Interview,55.0,Failed
+1769,880,Screening,51.0,Failed
+1770,881,Screening,58.0,Passed
+1771,881,Technical Interview,50.0,Failed
+1772,882,Screening,52.0,Failed
+1773,883,Screening,18.0,Failed
+1774,884,Screening,77.0,Passed
+1775,884,Technical Interview,84.0,Passed
+1776,884,HR Interview,93.0,Passed
+1777,885,Screening,39.0,Failed
+1778,886,Screening,53.0,Failed
+1779,887,Screening,31.0,Failed
+1780,888,Screening,52.0,Failed
+1781,889,Screening,46.0,Failed
+1782,890,Screening,48.0,Failed
+1783,891,Screening,41.0,Failed
+1784,892,Screening,44.0,Failed
+1785,893,Screening,60.0,Passed
+1786,893,Technical Interview,75.0,Passed
+1787,893,HR Interview,26.0,Failed
+1788,894,Screening,58.0,Passed
+1789,894,Technical Interview,63.0,Passed
+1790,894,HR Interview,71.0,Passed
+1791,895,Screening,72.0,Passed
+1792,895,Technical Interview,89.0,Passed
+1793,895,HR Interview,61.0,Failed
+1794,896,Screening,47.0,Failed
+1795,897,Screening,57.0,Passed
+1796,897,Technical Interview,68.0,Passed
+1797,897,HR Interview,50.0,Failed
+1798,898,Screening,57.0,Passed
+1799,898,Technical Interview,63.0,Passed
+1800,898,HR Interview,78.0,Passed
+1801,899,Screening,100.0,Passed
+1802,899,Technical Interview,100.0,Passed
+1803,899,HR Interview,84.0,Passed
+1804,900,Screening,37.0,Failed
+1805,901,Screening,47.0,Failed
+1806,902,Screening,61.0,Passed
+1807,902,Technical Interview,23.0,Failed
+1808,903,Screening,55.0,Passed
+1809,903,Technical Interview,76.0,Passed
+1810,903,HR Interview,69.0,Passed
+1811,904,Screening,86.0,Passed
+1812,904,Technical Interview,73.0,Passed
+1813,904,HR Interview,76.0,Passed
+1814,905,Screening,64.0,Passed
+1815,905,Technical Interview,37.0,Failed
+1816,906,Screening,66.0,Passed
+1817,906,Technical Interview,72.0,Passed
+1818,906,HR Interview,39.0,Failed
+1819,907,Screening,74.0,Passed
+1820,907,Technical Interview,50.0,Failed
+1821,908,Screening,53.0,Failed
+1822,909,Screening,47.0,Failed
+1823,910,Screening,50.0,Failed
+1824,911,Screening,76.0,Passed
+1825,911,Technical Interview,77.0,Passed
+1826,911,HR Interview,42.0,Failed
+1827,912,Screening,50.0,Failed
+1828,913,Screening,56.0,Passed
+1829,913,Technical Interview,52.0,Failed
+1830,914,Screening,44.0,Failed
+1831,915,Screening,64.0,Passed
+1832,915,Technical Interview,56.0,Failed
+1833,916,Screening,60.0,Passed
+1834,916,Technical Interview,60.0,Passed
+1835,916,HR Interview,45.0,Failed
+1836,917,Screening,66.0,Passed
+1837,917,Technical Interview,32.0,Failed
+1838,918,Screening,51.0,Failed
+1839,919,Screening,81.0,Passed
+1840,919,Technical Interview,93.0,Passed
+1841,919,HR Interview,72.0,Passed
+1842,920,Screening,63.0,Passed
+1843,920,Technical Interview,100.0,Passed
+1844,920,HR Interview,46.0,Failed
+1845,921,Screening,46.0,Failed
+1846,922,Screening,48.0,Failed
+1847,923,Screening,31.0,Failed
+1848,924,Screening,55.0,Passed
+1849,924,Technical Interview,71.0,Passed
+1850,924,HR Interview,64.0,Failed
+1851,925,Screening,49.0,Failed
+1852,926,Screening,67.0,Passed
+1853,926,Technical Interview,77.0,Passed
+1854,926,HR Interview,61.0,Failed
+1855,927,Screening,46.0,Failed
+1856,928,Screening,63.0,Passed
+1857,928,Technical Interview,70.0,Passed
+1858,928,HR Interview,80.0,Passed
+1859,929,Screening,38.0,Failed
+1860,930,Screening,61.0,Passed
+1861,930,Technical Interview,61.0,Passed
+1862,930,HR Interview,60.0,Failed
+1863,931,Screening,64.0,Passed
+1864,931,Technical Interview,50.0,Failed
+1865,932,Screening,70.0,Passed
+1866,932,Technical Interview,60.0,Passed
+1867,932,HR Interview,74.0,Passed
+1868,933,Screening,58.0,Passed
+1869,933,Technical Interview,66.0,Passed
+1870,933,HR Interview,37.0,Failed
+1871,934,Screening,45.0,Failed
+1872,935,Screening,57.0,Passed
+1873,935,Technical Interview,74.0,Passed
+1874,935,HR Interview,81.0,Passed
+1875,936,Screening,49.0,Failed
+1876,937,Screening,46.0,Failed
+1877,938,Screening,59.0,Passed
+1878,938,Technical Interview,48.0,Failed
+1879,939,Screening,67.0,Passed
+1880,939,Technical Interview,63.0,Passed
+1881,939,HR Interview,62.0,Failed
+1882,940,Screening,71.0,Passed
+1883,940,Technical Interview,47.0,Failed
+1884,941,Screening,56.0,Passed
+1885,941,Technical Interview,48.0,Failed
+1886,942,Screening,73.0,Passed
+1887,942,Technical Interview,92.0,Passed
+1888,942,HR Interview,62.0,Failed
+1889,943,Screening,28.0,Failed
+1890,944,Screening,60.0,Passed
+1891,944,Technical Interview,63.0,Passed
+1892,944,HR Interview,22.0,Failed
+1893,945,Screening,60.0,Passed
+1894,945,Technical Interview,56.0,Failed
+1895,946,Screening,42.0,Failed
+1896,947,Screening,49.0,Failed
+1897,948,Screening,65.0,Passed
+1898,948,Technical Interview,59.0,Failed
+1899,949,Screening,63.0,Passed
+1900,949,Technical Interview,77.0,Passed
+1901,949,HR Interview,72.0,Passed
+1902,950,Screening,49.0,Failed
+1903,951,Screening,30.0,Failed
+1904,952,Screening,73.0,Passed
+1905,952,Technical Interview,60.0,Passed
+1906,952,HR Interview,44.0,Failed
+1907,953,Screening,51.0,Failed
+1908,954,Screening,26.0,Failed
+1909,955,Screening,63.0,Passed
+1910,955,Technical Interview,65.0,Passed
+1911,955,HR Interview,40.0,Failed
+1912,956,Screening,57.0,Passed
+1913,956,Technical Interview,46.0,Failed
+1914,957,Screening,68.0,Passed
+1915,957,Technical Interview,83.0,Passed
+1916,957,HR Interview,54.0,Failed
+1917,958,Screening,71.0,Passed
+1918,958,Technical Interview,56.0,Failed
+1919,959,Screening,34.0,Failed
+1920,960,Screening,56.0,Passed
+1921,960,Technical Interview,70.0,Passed
+1922,960,HR Interview,75.0,Passed
+1923,961,Screening,55.0,Passed
+1924,961,Technical Interview,49.0,Failed
+1925,962,Screening,46.0,Failed
+1926,963,Screening,50.0,Failed
+1927,964,Screening,60.0,Passed
+1928,964,Technical Interview,69.0,Passed
+1929,964,HR Interview,53.0,Failed
+1930,965,Screening,67.0,Passed
+1931,965,Technical Interview,46.0,Failed
+1932,966,Screening,50.0,Failed
+1933,967,Screening,57.0,Passed
+1934,967,Technical Interview,71.0,Passed
+1935,967,HR Interview,49.0,Failed
+1936,968,Screening,41.0,Failed
+1937,969,Screening,58.0,Passed
+1938,969,Technical Interview,59.0,Failed
+1939,970,Screening,31.0,Failed
+1940,971,Screening,81.0,Passed
+1941,971,Technical Interview,65.0,Passed
+1942,971,HR Interview,79.0,Passed
+1943,972,Screening,45.0,Failed
+1944,973,Screening,71.0,Passed
+1945,973,Technical Interview,47.0,Failed
+1946,974,Screening,87.0,Passed
+1947,974,Technical Interview,89.0,Passed
+1948,974,HR Interview,99.0,Passed
+1949,975,Screening,51.0,Failed
+1950,976,Screening,74.0,Passed
+1951,976,Technical Interview,80.0,Passed
+1952,976,HR Interview,72.0,Passed
+1953,977,Screening,31.0,Failed
+1954,978,Screening,48.0,Failed
+1955,979,Screening,69.0,Passed
+1956,979,Technical Interview,45.0,Failed
+1957,980,Screening,33.0,Failed
+1958,981,Screening,71.0,Passed
+1959,981,Technical Interview,46.0,Failed
+1960,982,Screening,47.0,Failed
+1961,983,Screening,43.0,Failed
+1962,984,Screening,60.0,Passed
+1963,984,Technical Interview,51.0,Failed
+1964,985,Screening,46.0,Failed
+1965,986,Screening,83.0,Passed
+1966,986,Technical Interview,65.0,Passed
+1967,986,HR Interview,43.0,Failed
+1968,987,Screening,55.0,Passed
+1969,987,Technical Interview,54.0,Failed
+1970,988,Screening,72.0,Passed
+1971,988,Technical Interview,68.0,Passed
+1972,988,HR Interview,39.0,Failed
+1973,989,Screening,50.0,Failed
+1974,990,Screening,68.0,Passed
+1975,990,Technical Interview,70.0,Passed
+1976,990,HR Interview,59.0,Failed
+1977,991,Screening,79.0,Passed
+1978,991,Technical Interview,72.0,Passed
+1979,991,HR Interview,58.0,Failed
+1980,992,Screening,55.0,Passed
+1981,992,Technical Interview,53.0,Failed
+1982,993,Screening,60.0,Passed
+1983,993,Technical Interview,38.0,Failed
+1984,994,Screening,37.0,Failed
+1985,995,Screening,62.0,Passed
+1986,995,Technical Interview,49.0,Failed
+1987,996,Screening,61.0,Passed
+1988,996,Technical Interview,70.0,Passed
+1989,996,HR Interview,58.0,Failed
+1990,997,Screening,63.0,Passed
+1991,997,Technical Interview,70.0,Passed
+1992,997,HR Interview,46.0,Failed
+1993,998,Screening,56.0,Passed
+1994,998,Technical Interview,74.0,Passed
+1995,998,HR Interview,69.0,Passed
+1996,999,Screening,79.0,Passed
+1997,999,Technical Interview,65.0,Passed
+1998,999,HR Interview,51.0,Failed
+1999,1000,Screening,53.0,Failed
+2000,1001,Screening,69.0,Passed
+2001,1001,Technical Interview,52.0,Failed
+2002,1002,Screening,46.0,Failed
+2003,1003,Screening,62.0,Passed
+2004,1003,Technical Interview,37.0,Failed
+2005,1004,Screening,72.0,Passed
+2006,1004,Technical Interview,69.0,Passed
+2007,1004,HR Interview,39.0,Failed
+2008,1005,Screening,38.0,Failed
+2009,1006,Screening,45.0,Failed
+2010,1007,Screening,59.0,Passed
+2011,1007,Technical Interview,58.0,Failed
+2012,1008,Screening,52.0,Failed
+2013,1009,Screening,63.0,Passed
+2014,1009,Technical Interview,66.0,Passed
+2015,1009,HR Interview,47.0,Failed
+2016,1010,Screening,56.0,Passed
+2017,1010,Technical Interview,74.0,Passed
+2018,1010,HR Interview,68.0,Passed
+2019,1011,Screening,62.0,Passed
+2020,1011,Technical Interview,93.0,Passed
+2021,1011,HR Interview,40.0,Failed
+2022,1012,Screening,63.0,Passed
+2023,1012,Technical Interview,80.0,Passed
+2024,1012,HR Interview,61.0,Failed
+2025,1013,Screening,79.0,Passed
+2026,1013,Technical Interview,84.0,Passed
+2027,1013,HR Interview,87.0,Passed
+2028,1014,Screening,75.0,Passed
+2029,1014,Technical Interview,64.0,Passed
+2030,1014,HR Interview,74.0,Passed
+2031,1015,Screening,57.0,Passed
+2032,1015,Technical Interview,89.0,Passed
+2033,1015,HR Interview,34.0,Failed
+2034,1016,Screening,62.0,Passed
+2035,1016,Technical Interview,54.0,Failed
+2036,1017,Screening,66.0,Passed
+2037,1017,Technical Interview,66.0,Passed
+2038,1017,HR Interview,74.0,Passed
+2039,1018,Screening,74.0,Passed
+2040,1018,Technical Interview,99.0,Passed
+2041,1018,HR Interview,84.0,Passed
+2042,1019,Screening,63.0,Passed
+2043,1019,Technical Interview,45.0,Failed
+2044,1020,Screening,56.0,Passed
+2045,1020,Technical Interview,72.0,Passed
+2046,1020,HR Interview,71.0,Passed
+2047,1021,Screening,69.0,Passed
+2048,1021,Technical Interview,55.0,Failed
+2049,1022,Screening,65.0,Passed
+2050,1022,Technical Interview,57.0,Failed
+2051,1023,Screening,65.0,Passed
+2052,1023,Technical Interview,68.0,Passed
+2053,1023,HR Interview,33.0,Failed
+2054,1024,Screening,53.0,Failed
+2055,1025,Screening,56.0,Passed
+2056,1025,Technical Interview,60.0,Passed
+2057,1025,HR Interview,43.0,Failed
+2058,1026,Screening,63.0,Passed
+2059,1026,Technical Interview,38.0,Failed
+2060,1027,Screening,35.0,Failed
+2061,1028,Screening,58.0,Passed
+2062,1028,Technical Interview,69.0,Passed
+2063,1028,HR Interview,77.0,Passed
+2064,1029,Screening,35.0,Failed
+2065,1030,Screening,69.0,Passed
+2066,1030,Technical Interview,75.0,Passed
+2067,1030,HR Interview,61.0,Failed
+2068,1031,Screening,61.0,Passed
+2069,1031,Technical Interview,38.0,Failed
+2070,1032,Screening,93.0,Passed
+2071,1032,Technical Interview,95.0,Passed
+2072,1032,HR Interview,58.0,Failed
+2073,1033,Screening,54.0,Failed
+2074,1034,Screening,76.0,Passed
+2075,1034,Technical Interview,50.0,Failed
+2076,1035,Screening,75.0,Passed
+2077,1035,Technical Interview,68.0,Passed
+2078,1035,HR Interview,49.0,Failed
+2079,1036,Screening,52.0,Failed
+2080,1037,Screening,61.0,Passed
+2081,1037,Technical Interview,38.0,Failed
+2082,1038,Screening,62.0,Passed
+2083,1038,Technical Interview,76.0,Passed
+2084,1038,HR Interview,49.0,Failed
+2085,1039,Screening,69.0,Passed
+2086,1039,Technical Interview,50.0,Failed
+2087,1040,Screening,73.0,Passed
+2088,1040,Technical Interview,78.0,Passed
+2089,1040,HR Interview,48.0,Failed
+2090,1041,Screening,68.0,Passed
+2091,1041,Technical Interview,67.0,Passed
+2092,1041,HR Interview,67.0,Passed
+2093,1042,Screening,57.0,Passed
+2094,1042,Technical Interview,86.0,Passed
+2095,1042,HR Interview,71.0,Passed
+2096,1043,Screening,96.0,Passed
+2097,1043,Technical Interview,99.0,Passed
+2098,1043,HR Interview,71.0,Passed
+2099,1044,Screening,44.0,Failed
+2100,1045,Screening,40.0,Failed
+2101,1046,Screening,58.0,Passed
+2102,1046,Technical Interview,74.0,Passed
+2103,1046,HR Interview,52.0,Failed
+2104,1047,Screening,57.0,Passed
+2105,1047,Technical Interview,36.0,Failed
+2106,1048,Screening,72.0,Passed
+2107,1048,Technical Interview,43.0,Failed
+2108,1049,Screening,42.0,Failed
+2109,1050,Screening,51.0,Failed
+2110,1051,Screening,54.0,Failed
+2111,1052,Screening,55.0,Passed
+2112,1052,Technical Interview,60.0,Passed
+2113,1052,HR Interview,69.0,Passed
+2114,1053,Screening,67.0,Passed
+2115,1053,Technical Interview,45.0,Failed
+2116,1054,Screening,49.0,Failed
+2117,1055,Screening,71.0,Passed
+2118,1055,Technical Interview,75.0,Passed
+2119,1055,HR Interview,72.0,Passed
+2120,1056,Screening,66.0,Passed
+2121,1056,Technical Interview,73.0,Passed
+2122,1056,HR Interview,40.0,Failed
+2123,1057,Screening,64.0,Passed
+2124,1057,Technical Interview,62.0,Passed
+2125,1057,HR Interview,35.0,Failed
+2126,1058,Screening,60.0,Passed
+2127,1058,Technical Interview,62.0,Passed
+2128,1058,HR Interview,50.0,Failed
+2129,1059,Screening,30.0,Failed
+2130,1060,Screening,47.0,Failed
+2131,1061,Screening,43.0,Failed
+2132,1062,Screening,52.0,Failed
+2133,1063,Screening,69.0,Passed
+2134,1063,Technical Interview,69.0,Passed
+2135,1063,HR Interview,62.0,Failed
+2136,1064,Screening,51.0,Failed
+2137,1065,Screening,39.0,Failed
+2138,1066,Screening,57.0,Passed
+2139,1066,Technical Interview,36.0,Failed
+2140,1067,Screening,66.0,Passed
+2141,1067,Technical Interview,62.0,Passed
+2142,1067,HR Interview,44.0,Failed
+2143,1068,Screening,60.0,Passed
+2144,1068,Technical Interview,71.0,Passed
+2145,1068,HR Interview,42.0,Failed
+2146,1069,Screening,53.0,Failed
+2147,1070,Screening,52.0,Failed
+2148,1071,Screening,34.0,Failed
+2149,1072,Screening,54.0,Failed
+2150,1073,Screening,71.0,Passed
+2151,1073,Technical Interview,51.0,Failed
+2152,1074,Screening,53.0,Failed
+2153,1075,Screening,42.0,Failed
+2154,1076,Screening,61.0,Passed
+2155,1076,Technical Interview,45.0,Failed
+2156,1077,Screening,76.0,Passed
+2157,1077,Technical Interview,87.0,Passed
+2158,1077,HR Interview,59.0,Failed
+2159,1078,Screening,72.0,Passed
+2160,1078,Technical Interview,41.0,Failed
+2161,1079,Screening,69.0,Passed
+2162,1079,Technical Interview,81.0,Passed
+2163,1079,HR Interview,55.0,Failed
+2164,1080,Screening,50.0,Failed
+2165,1081,Screening,76.0,Passed
+2166,1081,Technical Interview,71.0,Passed
+2167,1081,HR Interview,78.0,Passed
+2168,1082,Screening,61.0,Passed
+2169,1082,Technical Interview,93.0,Passed
+2170,1082,HR Interview,61.0,Failed
+2171,1083,Screening,45.0,Failed
+2172,1084,Screening,27.0,Failed
+2173,1085,Screening,69.0,Passed
+2174,1085,Technical Interview,72.0,Passed
+2175,1085,HR Interview,65.0,Passed
+2176,1086,Screening,59.0,Passed
+2177,1086,Technical Interview,60.0,Passed
+2178,1086,HR Interview,49.0,Failed
+2179,1087,Screening,55.0,Passed
+2180,1087,Technical Interview,32.0,Failed
+2181,1088,Screening,29.0,Failed
+2182,1089,Screening,71.0,Passed
+2183,1089,Technical Interview,56.0,Failed
+2184,1090,Screening,70.0,Passed
+2185,1090,Technical Interview,75.0,Passed
+2186,1090,HR Interview,52.0,Failed
+2187,1091,Screening,53.0,Failed
+2188,1092,Screening,70.0,Passed
+2189,1092,Technical Interview,66.0,Passed
+2190,1092,HR Interview,85.0,Passed
+2191,1093,Screening,38.0,Failed
+2192,1094,Screening,62.0,Passed
+2193,1094,Technical Interview,71.0,Passed
+2194,1094,HR Interview,58.0,Failed
+2195,1095,Screening,77.0,Passed
+2196,1095,Technical Interview,65.0,Passed
+2197,1095,HR Interview,59.0,Failed
+2198,1096,Screening,65.0,Passed
+2199,1096,Technical Interview,70.0,Passed
+2200,1096,HR Interview,69.0,Passed
+2201,1097,Screening,37.0,Failed
+2202,1098,Screening,52.0,Failed
+2203,1099,Screening,68.0,Passed
+2204,1099,Technical Interview,64.0,Passed
+2205,1099,HR Interview,63.0,Failed
+2206,1100,Screening,72.0,Passed
+2207,1100,Technical Interview,21.0,Failed
+2208,1101,Screening,55.0,Passed
+2209,1101,Technical Interview,44.0,Failed
+2210,1102,Screening,61.0,Passed
+2211,1102,Technical Interview,56.0,Failed
+2212,1103,Screening,72.0,Passed
+2213,1103,Technical Interview,82.0,Passed
+2214,1103,HR Interview,48.0,Failed
+2215,1104,Screening,63.0,Passed
+2216,1104,Technical Interview,55.0,Failed
+2217,1105,Screening,49.0,Failed
+2218,1106,Screening,54.0,Failed
+2219,1107,Screening,71.0,Passed
+2220,1107,Technical Interview,55.0,Failed
+2221,1108,Screening,55.0,Passed
+2222,1108,Technical Interview,79.0,Passed
+2223,1108,HR Interview,47.0,Failed
+2224,1109,Screening,100.0,Passed
+2225,1109,Technical Interview,100.0,Passed
+2226,1109,HR Interview,55.0,Failed
+2227,1110,Screening,81.0,Passed
+2228,1110,Technical Interview,70.0,Passed
+2229,1110,HR Interview,44.0,Failed
+2230,1111,Screening,36.0,Failed
+2231,1112,Screening,62.0,Passed
+2232,1112,Technical Interview,51.0,Failed
+2233,1113,Screening,51.0,Failed
+2234,1114,Screening,48.0,Failed
+2235,1115,Screening,56.0,Passed
+2236,1115,Technical Interview,78.0,Passed
+2237,1115,HR Interview,53.0,Failed
+2238,1116,Screening,47.0,Failed
+2239,1117,Screening,51.0,Failed
+2240,1118,Screening,49.0,Failed
+2241,1119,Screening,53.0,Failed
+2242,1120,Screening,37.0,Failed
+2243,1121,Screening,53.0,Failed
+2244,1122,Screening,62.0,Passed
+2245,1122,Technical Interview,56.0,Failed
+2246,1123,Screening,46.0,Failed
+2247,1124,Screening,58.0,Passed
+2248,1124,Technical Interview,72.0,Passed
+2249,1124,HR Interview,54.0,Failed
+2250,1125,Screening,50.0,Failed
+2251,1126,Screening,66.0,Passed
+2252,1126,Technical Interview,68.0,Passed
+2253,1126,HR Interview,72.0,Passed
+2254,1127,Screening,61.0,Passed
+2255,1127,Technical Interview,63.0,Passed
+2256,1127,HR Interview,57.0,Failed
+2257,1128,Screening,58.0,Passed
+2258,1128,Technical Interview,79.0,Passed
+2259,1128,HR Interview,48.0,Failed
+2260,1129,Screening,51.0,Failed
+2261,1130,Screening,54.0,Failed
+2262,1131,Screening,62.0,Passed
+2263,1131,Technical Interview,56.0,Failed
+2264,1132,Screening,45.0,Failed
+2265,1133,Screening,67.0,Passed
+2266,1133,Technical Interview,74.0,Passed
+2267,1133,HR Interview,64.0,Failed
+2268,1134,Screening,53.0,Failed
+2269,1135,Screening,55.0,Passed
+2270,1135,Technical Interview,72.0,Passed
+2271,1135,HR Interview,35.0,Failed
+2272,1136,Screening,62.0,Passed
+2273,1136,Technical Interview,43.0,Failed
+2274,1137,Screening,74.0,Passed
+2275,1137,Technical Interview,45.0,Failed
+2276,1138,Screening,45.0,Failed
+2277,1139,Screening,63.0,Passed
+2278,1139,Technical Interview,78.0,Passed
+2279,1139,HR Interview,57.0,Failed
+2280,1140,Screening,39.0,Failed
+2281,1141,Screening,36.0,Failed
+2282,1142,Screening,66.0,Passed
+2283,1142,Technical Interview,79.0,Passed
+2284,1142,HR Interview,58.0,Failed
+2285,1143,Screening,96.0,Passed
+2286,1143,Technical Interview,100.0,Passed
+2287,1143,HR Interview,67.0,Passed
+2288,1144,Screening,57.0,Passed
+2289,1144,Technical Interview,57.0,Failed
+2290,1145,Screening,53.0,Failed
+2291,1146,Screening,54.0,Failed
+2292,1147,Screening,62.0,Passed
+2293,1147,Technical Interview,60.0,Passed
+2294,1147,HR Interview,30.0,Failed
+2295,1148,Screening,70.0,Passed
+2296,1148,Technical Interview,83.0,Passed
+2297,1148,HR Interview,65.0,Passed
+2298,1149,Screening,50.0,Failed
+2299,1150,Screening,59.0,Passed
+2300,1150,Technical Interview,92.0,Passed
+2301,1150,HR Interview,76.0,Passed
+2302,1151,Screening,45.0,Failed
+2303,1152,Screening,64.0,Passed
+2304,1152,Technical Interview,56.0,Failed
+2305,1153,Screening,31.0,Failed
+2306,1154,Screening,57.0,Passed
+2307,1154,Technical Interview,79.0,Passed
+2308,1154,HR Interview,85.0,Passed
+2309,1155,Screening,67.0,Passed
+2310,1155,Technical Interview,59.0,Failed
+2311,1156,Screening,52.0,Failed
+2312,1157,Screening,35.0,Failed
+2313,1158,Screening,49.0,Failed
+2314,1159,Screening,38.0,Failed
+2315,1160,Screening,70.0,Passed
+2316,1160,Technical Interview,43.0,Failed
+2317,1161,Screening,80.0,Passed
+2318,1161,Technical Interview,62.0,Passed
+2319,1161,HR Interview,68.0,Passed
+2320,1162,Screening,67.0,Passed
+2321,1162,Technical Interview,54.0,Failed
+2322,1163,Screening,46.0,Failed
+2323,1164,Screening,63.0,Passed
+2324,1164,Technical Interview,64.0,Passed
+2325,1164,HR Interview,59.0,Failed
+2326,1165,Screening,84.0,Passed
+2327,1165,Technical Interview,84.0,Passed
+2328,1165,HR Interview,54.0,Failed
+2329,1166,Screening,73.0,Passed
+2330,1166,Technical Interview,54.0,Failed
+2331,1167,Screening,64.0,Passed
+2332,1167,Technical Interview,60.0,Passed
+2333,1167,HR Interview,50.0,Failed
+2334,1168,Screening,59.0,Passed
+2335,1168,Technical Interview,62.0,Passed
+2336,1168,HR Interview,43.0,Failed
+2337,1169,Screening,100.0,Passed
+2338,1169,Technical Interview,94.0,Passed
+2339,1169,HR Interview,81.0,Passed
+2340,1170,Screening,76.0,Passed
+2341,1170,Technical Interview,67.0,Passed
+2342,1170,HR Interview,76.0,Passed
+2343,1171,Screening,47.0,Failed
+2344,1172,Screening,70.0,Passed
+2345,1172,Technical Interview,65.0,Passed
+2346,1172,HR Interview,84.0,Passed
+2347,1173,Screening,71.0,Passed
+2348,1173,Technical Interview,57.0,Failed
+2349,1174,Screening,49.0,Failed
+2350,1175,Screening,75.0,Passed
+2351,1175,Technical Interview,74.0,Passed
+2352,1175,HR Interview,56.0,Failed
+2353,1176,Screening,46.0,Failed
+2354,1177,Screening,78.0,Passed
+2355,1177,Technical Interview,73.0,Passed
+2356,1177,HR Interview,54.0,Failed
+2357,1178,Screening,65.0,Passed
+2358,1178,Technical Interview,88.0,Passed
+2359,1178,HR Interview,49.0,Failed
+2360,1179,Screening,62.0,Passed
+2361,1179,Technical Interview,53.0,Failed
+2362,1180,Screening,46.0,Failed
+2363,1181,Screening,51.0,Failed
+2364,1182,Screening,42.0,Failed
+2365,1183,Screening,54.0,Failed
+2366,1184,Screening,55.0,Passed
+2367,1184,Technical Interview,64.0,Passed
+2368,1184,HR Interview,54.0,Failed
+2369,1185,Screening,41.0,Failed
+2370,1186,Screening,66.0,Passed
+2371,1186,Technical Interview,56.0,Failed
+2372,1187,Screening,78.0,Passed
+2373,1187,Technical Interview,72.0,Passed
+2374,1187,HR Interview,71.0,Passed
+2375,1188,Screening,42.0,Failed
+2376,1189,Screening,55.0,Passed
+2377,1189,Technical Interview,67.0,Passed
+2378,1189,HR Interview,45.0,Failed
+2379,1190,Screening,49.0,Failed
+2380,1191,Screening,29.0,Failed
+2381,1192,Screening,52.0,Failed
+2382,1193,Screening,57.0,Passed
+2383,1193,Technical Interview,73.0,Passed
+2384,1193,HR Interview,93.0,Passed
+2385,1194,Screening,69.0,Passed
+2386,1194,Technical Interview,56.0,Failed
+2387,1195,Screening,64.0,Passed
+2388,1195,Technical Interview,48.0,Failed
+2389,1196,Screening,73.0,Passed
+2390,1196,Technical Interview,61.0,Passed
+2391,1196,HR Interview,59.0,Failed
+2392,1197,Screening,80.0,Passed
+2393,1197,Technical Interview,64.0,Passed
+2394,1197,HR Interview,76.0,Passed
+2395,1198,Screening,43.0,Failed
+2396,1199,Screening,53.0,Failed
+2397,1200,Screening,53.0,Failed

@@ -1,0 +1,6 @@
+recruiter_id,recruiter_name,candidates_handled,interviews_conducted,offers_released,hires_closed,avg_time_to_hire,offer_conversion
+101,Sarah Jenkins,250,480,33,25,22.72,0.7575757575757576
+102,Michael Chang,242,486,35,29,22.275862068965516,0.8285714285714286
+103,Amanda Ross,243,492,39,31,21.451612903225808,0.7948717948717948
+104,David Kim,233,472,39,35,22.62857142857143,0.8974358974358975
+105,Priya Sharma,232,467,40,35,21.2,0.875
